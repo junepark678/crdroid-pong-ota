@@ -1,1 +1,4 @@
-No builds published yet.
+crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-11 14:41 UTC
+Android 17.0 (CP2A.260605.016), security patch 2026-12-01
+
+First build of the personal OTA service.

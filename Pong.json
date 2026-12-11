@@ -1,3 +1,30 @@
 {
-    "response": []
+    "response": [
+        {
+            "maintainer": "junepark678",
+            "oem": "Nothing",
+            "device": "Phone (2)",
+            "filename": "crDroidAndroid-17.0-20261211-1441-Pong-v13.2.zip",
+            "download": "https://github.com/junepark678/crdroid-pong-ota/releases/download/v13.2-20261211-1441/crDroidAndroid-17.0-20261211-1441-Pong-v13.2.zip",
+            "timestamp": 1797000094,
+            "md5": "f2f8d90883cc3ec9c55a81bac74a0180",
+            "sha256": "d2637a9840c84ab512c6acbb38e9de5e29a8032c48c6211ca2aeed52920decae",
+            "size": 1986434405,
+            "version": "13.2",
+            "os_patch_level": "2026-12-01",
+            "os_sdk_level": 37,
+            "buildtype": "Unofficial",
+            "forum": "",
+            "gapps": "",
+            "firmware": "",
+            "modem": "",
+            "bootloader": "",
+            "recovery": "",
+            "paypal": "",
+            "telegram": "",
+            "dt": "https://github.com/Pong-Development/device_nothing_Pong",
+            "common-dt": "",
+            "kernel": "https://github.com/Pong-Development/kernel_nothing_sm8475"
+        }
+    ]
 }
