@@ -9,7 +9,7 @@ They're built from the [Pong-Development](https://github.com/Pong-Development) d
 
 ## Signing
 
-Every build is signed with this project's private release key. The phone and its recovery only accept update packages signed with that key.
+Every build is signed with this project's private release key, and so is every app and system module in it. The phone only accepts system updates signed with that key. Recovery also keeps LineageOS's official key; LineageOS doesn't build for this device, and the update package checks the device name.
 
 Release certificate SHA-256: `E7:C0:74:8C:26:4C:08:F9:D0:33:63:59:BB:32:69:E2:0B:29:18:79:D6:97:91:CD:8C:EF:C1:21:CC:21:E8:23`
 
@@ -18,7 +18,7 @@ Release certificate SHA-256: `E7:C0:74:8C:26:4C:08:F9:D0:33:63:59:BB:32:69:E2:0B
 Builds signed with a different key won't update in place, so this needs a clean install that wipes your data.
 
 1. Update to the latest stock Nothing OS 4.1 and unlock the bootloader. Firmware isn't included in these zips.
-2. Extract `Pong-images-<date>.zip` from the release, then run:
+2. Extract `Pong-images-<date>-<time>.zip` from the release, then run:
    ```
    fastboot flash boot boot.img
    fastboot flash dtbo dtbo.img
@@ -27,7 +27,12 @@ Builds signed with a different key won't update in place, so this needs a clean 
    fastboot reboot recovery
    ```
 3. In recovery, choose **Factory reset → Format data / factory reset**, then **Apply update → Apply from ADB**, and run:
-   `adb sideload crDroidAndroid-17.0-<date>-Pong-v<ver>.zip`
+   `adb sideload crDroidAndroid-17.0-<date>-<time>-Pong-v<ver>.zip`
 4. Reboot. Later updates arrive through the Updater app.
 
 Check downloads against `SHA256SUMS` in each release.
+
+## Notes
+
+- The bootloader stays unlocked. Verified boot uses the device tree's test keys with verification disabled, so the signing key protects updates but not boot-time integrity.
+- Each full update is about 2 GB. Builds are only published when crDroid, LineageOS or the device trees actually change.
