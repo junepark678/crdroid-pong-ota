@@ -1,29 +1,209 @@
-crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-11 18:21 UTC
+crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-19 03:11 UTC
 Android 17.0 (CP2A.260605.016), security patch 2026-12-01
+Vanadium WebView 159.0.8154.112.0 (source: https://github.com/GrapheneOS/Vanadium/tree/159.0.8154.112.0, Chromium 159.0.8154.112)
+GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
 
 
 changed projects : 
 
-	external/chromium-webview/patches changed from 15818b5da0a9914a33dbe6e24a8a5ebb3c11686c to cdfc8e729874376d938f31d264ac8df0578f258b
-		[+]   Update Chromium Webview to 159.0.8154.80
+	android changed from 260320e7853137808b41580593b20e2f7ca14e07 to 7ce5fb3db5b84e9af81c1f62696b02f0f74f45a3
+		[+]   manifest: Track external/skia
+		[+]   manifest: Track openssl
+		[+]   Merge 'lineage-24.0' into 17.0
+		[+]   manifest: Switch to our forks for timezone updates
 
-	external/chromium-webview/prebuilt/arm changed from 1ff4f09739610e096fbdf54a117a1f649912b2d5 to 322d49c6d3f4cd43b8bdd9b3899486f83e13cdb6
-		[+]   Update Chromium Webview arm to 159.0.8154.80
+	bionic changed from 3ea587bfb636f76c9a57fa2d7876a5c3751d6676 to f7eda80c07aacd852d9936c09c49db3a1c67a265
+		[+]   custom_rom_hide: Update package filter list
 
-	external/chromium-webview/prebuilt/arm64 changed from 44937cded7fe4ee11380ea5220a785062f9fb75a to 64d45030590c6d08f043d1e8106527c01ef234f6
-		[+]   Update Chromium Webview arm64 to 159.0.8154.80
+	device/lineage/atv changed from 24042ea763730b9968670b0f9bb6db3fc1a2b060 to 328813d18505a565733f82b49a93ddd7964ef862
+		[+]   atv: RemoteButtons: Try the power and input buttons too
+		[+]   atv: RemoteButtons: Add the input button
+		[+]   atv: Add RemoteButtons
 
-	external/chromium-webview/prebuilt/x86 changed from 0191d0e25dd177a366818a2ef934bf8fe0354398 to ae0c2dbdd1adb8178ee667598fc4ea7a3617635f
-		[+]   Update Chromium Webview x86 to 159.0.8154.80
+	device/lineage/sepolicy changed from 92acde1690c3fada59800804c97d5a8da722baa7 to 9c93b689cc3c13721af96aefa21400fe2abebc8c
+		[-]   sepolicy: Allow the trickystore keystore cert post-processor
+		[-]   sepolicy: Allow the updater to publish its status to SystemUpdateManager
+		[-]   sepolicy: Let the MatLog helper read pstore
+		[-]   sepolicy: Add rules for the MatLog kernel log helper
+		[-]   sepolicy: Add rules for custom emoji font
+		[-]   sepolicy: Move adb root to eng builds
+		[-]   sepolicy: Address denial for setting vbmeta prop
+		[-]   sepolicy: Address sandbox denials
+		[-]   sepolicy: Add permissions for secure Sandbox Vault
+		[-]   sepolicy: Allow game space set thread priority
+		[-]   sepolicy: Add support for game space
+		[-]   sepolicy: Add sandbox rules
+		[-]   sepolicy: Adding theme engine rules
+		[-]   sepolicy: Add rules to allow powerhal accessing IStates AIDL
+		[-]   sepolicy: Allow systemui access to bluetooth_lea_prop
+		[-]   sepolicy: Restrict build version props
+		[-]   sepolicy: Restrict pixel props usage
+		[-]   sepolicy: Address denial for webview crash
+		[-]   sepolicy: Allow platform read thermal sysfs
+		[-]   sepolicy: Address CachedAppOptimizer denial
+		[-]   common: Always run recovery in permissive domain
+		[-]   Revert "Make backuptool permissive only in non user builds"
+		[-]   common: Address denial for google services app
+		[-]   common: Address launcher app denials
+		[-]   sepolicy: Add support for boost framework
+		[-]   sepolicy: Allow gmscore_app to access system_data_file
+		[-]   sepolicy: Add support for LMOFreeform service
+		[-]   Allow launcher to access zram sysfs
+		[-]   sepolicy: Make Health service discoverable by Settings app
+		[-]   sepolicy: Label Dolby Sepolicy labels
+		[-]   Allow system app to read navbar config
+		[-]   sepolicy: Label more dirty writeback parameters
+		[-]   sepolicy: introduce app lock [2/4]
+		[-]   sepolicy: Label LinearmotorVibratorService
+		[-]   sepolicy: Move in pocket service sepolicy
+		[-]   sepolicy: Label skip unconfigure prop
+		[-]   Allow updater to read data files
+		[-]   updater_app: Address uncrypt denials
+		[-]   sepolicy: Allow system_server to read and write to sysfs_battery_supply
+		[-]   Update ota_update path
+		[-]   sepolicy: Allow launcher app to read archiving prop
+		[-]   Allow platform app to read memory info
+		[-]   sepolicy: Allow platform adjust camera shutter sound
+		[-]   Allow documents UI to access storage
+		[-]   sepolicy: Allow key disabler access for platform
+		[-]   sepolicy: Update custom legal prop
+		[+]   sepolicy: Allow GameSpace to use the PowerShare HAL
+		[+]   sepolicy: Address denials for Diagnostics app
+		[+]   sepolicy: Label SurfaceFlinger idle timer prop
+		[+]   sepolicy: Label refresh rate overlay node prop
+		[+]   sepolicy: Allow the trickystore keystore cert post-processor
+		[+]   sepolicy: Allow the updater to publish its status to SystemUpdateManager
+		[+]   sepolicy: Let the MatLog helper read pstore
+		[+]   sepolicy: Add rules for the MatLog kernel log helper
+		[+]   sepolicy: Add rules for custom emoji font
+		[+]   sepolicy: Move adb root to eng builds
+		[+]   sepolicy: Address denial for setting vbmeta prop
+		[+]   sepolicy: Address sandbox denials
+		[+]   sepolicy: Add permissions for secure Sandbox Vault
+		[+]   sepolicy: Allow game space set thread priority
+		[+]   sepolicy: Add support for game space
+		[+]   sepolicy: Add sandbox rules
+		[+]   sepolicy: Adding theme engine rules
+		[+]   sepolicy: Add rules to allow powerhal accessing IStates AIDL
+		[+]   sepolicy: Allow systemui access to bluetooth_lea_prop
+		[+]   sepolicy: Restrict build version props
+		[+]   sepolicy: Restrict pixel props usage
+		[+]   sepolicy: Address denial for webview crash
+		[+]   sepolicy: Allow platform read thermal sysfs
+		[+]   sepolicy: Address CachedAppOptimizer denial
+		[+]   common: Always run recovery in permissive domain
+		[+]   Revert "Make backuptool permissive only in non user builds"
+		[+]   common: Address denial for google services app
+		[+]   common: Address launcher app denials
+		[+]   sepolicy: Add support for boost framework
+		[+]   sepolicy: Allow gmscore_app to access system_data_file
+		[+]   sepolicy: Add support for LMOFreeform service
+		[+]   Allow launcher to access zram sysfs
+		[+]   sepolicy: Make Health service discoverable by Settings app
+		[+]   sepolicy: Label Dolby Sepolicy labels
+		[+]   Allow system app to read navbar config
+		[+]   sepolicy: Label more dirty writeback parameters
+		[+]   sepolicy: Label LinearmotorVibratorService
+		[+]   sepolicy: Move in pocket service sepolicy
+		[+]   sepolicy: Label skip unconfigure prop
+		[+]   Allow updater to read data files
+		[+]   updater_app: Address uncrypt denials
+		[+]   sepolicy: Allow system_server to read and write to sysfs_battery_supply
+		[+]   Update ota_update path
+		[+]   sepolicy: Allow launcher app to read archiving prop
+		[+]   Allow platform app to read memory info
+		[+]   sepolicy: Allow platform adjust camera shutter sound
+		[+]   Allow documents UI to access storage
+		[+]   sepolicy: Allow key disabler access for platform
+		[+]   sepolicy: Update custom legal prop
+		[+]   sepolicy: common: Add rules for Lineage accessories AIDL and service
+		[+]   common: private: Allow mediashell_app to read /proc/version
+		[+]   atv: system_ext: Dontaudit Netflix relabeling its app data
 
-	external/chromium-webview/prebuilt/x86_64 changed from b535d7a4b9a7373a63363f73ed46b90fa7675758 to 196df0260cd2d7ecdd94926c010202dc6162d391
-		[+]   Update Chromium Webview x86_64 to 159.0.8154.80
+	device/nothing/Pong changed from cf3e0f1a05cb90f95a2737b0f88c16249be0367e to 7ec738c752e9b6f5720242bcb46742f469f48a35
+		[+]   Pong: Ship GrapheneOS Camera and PDF Viewer
+		[+]   Pong: Ship the RCS ImsService and declare single registration
+		[+]   Pong: Add the RCS stack sources
+		[+]   Pong: raise the maximum number of users to 32
+		[+]   Pong: Ship Vanadium WebView and the GrapheneOS App Store
+		[+]   Pong: Pin firmware to Pong_B4.1-261014-1615
+		[+]   Pong: Prepare AVB for a custom-key bootloader relock
+		[+]   Pong: Add RcsProbe
+		[+]   Pong: overlay: Leave the device RCS ImsService unset
 
-	frameworks/av changed from 2c45944b33b78ce0776121ac0bd02a74bff77c15 to 1e662abb49252508b976e70f4922f48491b03803
-		[+]   camera: only build offline proc client when needed
-		[+]   camera: only check offline proc ABI sizes on 64-bit
+	device/qcom/sepolicy_vndr/legacy-um changed from 526280b44db84e95dc820535f578ae9f7e1c6963 to 998badaf73480ec99142c59fb668c65af704264c
+		[+]   common: Silence wfdservice default_android_service denial
+		[+]   common: Allow wifidisplayhalservice net_raw capability
+		[+]   sepolicy_vndr: msmsteppe: Label common wakeup nodes
+		[+]   sepolicy_vndr: msmsteppe: Label `discard_max_bytes` node
 
-	frameworks/base changed from e306d2f817f4954c046f2f22491edf056dac5259 to 33898299d45f97b9fff1d92d54eaf020831f358e
+	device/qcom/sepolicy_vndr/sm8850 changed from 520af592e4b13685e241f3f99b9b74d7a5f87e21 to 5a826d9c875e89806551cd736e21cfaf48b4d184
+		[+]   Merge tag 'LA.VENDOR.16.2.0.r1-22400-kaanapali.0' into staging/lineage-24.0_merge-LA.VENDOR.16.2.0.r1-22400-kaanapali.0
+		[+]   sepolicy: Allow vendor_qti_init_shell getattr on rtc_device
+		[+]   Merge 3d29df33773c74d92068f87b90a386cc5b6d6e6d on remote branch
+		[+]   Merge "sepolicy_vndr: Add AIDL qteeconnector sepolicy for bengal612s"
+		[+]   sepolicy_vndr: label wakeup node under sysfs_wakeup.
+		[+]   Merge ec37ba9010c53b4c68a9579934ec68da1798ae3f on remote branch
+		[+]   sepolicy_vndr: dontaudit net_admin capability for vendor_hal_perf_default
+		[+]   Merge "sepolicy_vndr: Added rule for camera usages"
+		[+]   sepolicy_vndr: Add AIDL qteeconnector sepolicy for bengal612s
+		[+]   Merge "sepolicy_vndr: Add Seraph camera sepolicy rules"
+		[+]   Merge "sepolicy_vndr: Allow Perf HAL to tune THP sysfs"
+		[+]   sepolicy_vndr: Add Seraph camera sepolicy rules
+		[+]   Merge "sepolicy_vndr: allow display to set prime cache prop"
+		[+]   sepolicy_vndr: allow display to set prime cache prop
+		[+]   sepolicy_vndr: Added rule for camera usages
+		[+]   Merge "sensors: allow sensors-hal to access /dev/dhms device node"
+		[+]   sepolicy_vndr: Allow Perf HAL to tune THP sysfs
+		[+]   Selinux denial while Widevine load TA
+		[+]   sensors: allow sensors-hal to access /dev/dhms device node
+		[+]   Merge "sepolicy_vndr: Add vendor property access for hal_health_default"
+		[+]   Merge "sepolicy_vndr: Allow hal_drm_widevine to access qseecom-ta DMA-buf heap"
+		[+]   Merge "sepolicy_vndr: Label smp2p_sleepstate_lmcu wakeup node for seraph"
+		[+]   Merge "sepolicy_vndr: Allow USB HAL to access udc sysfs nodes"
+		[+]   Merge "sepolicy_vndr: Add SELinux label for measured_fps sysfs node"
+		[+]   sepolicy_vndr: Add vendor property access for hal_health_default
+		[+]   Merge "hal_health: Add permissions for hal health to soc_name."
+		[+]   Merge "sepolicy_vndr: Add AIDL qteeconnector sepolicy for lahaina"
+		[+]   Merge "sepolicy_vndr: Add SELinux policy for DHMS device node"
+		[+]   sepolicy_vndr: Allow hal_drm_widevine to access qseecom-ta DMA-buf heap
+		[+]   sepolicy_vndr: Add AIDL qteeconnector sepolicy for lahaina
+		[+]   sepolicy_vndr: Add SELinux policy for DHMS device node
+		[+]   hal_health: Add permissions for hal health to soc_name.
+		[+]   sepolicy_vndr: Add SELinux label for measured_fps sysfs node
+		[+]   sepolicy_vndr: Label smp2p_sleepstate_lmcu wakeup node for seraph
+		[+]   sepolicy_vndr: Allow USB HAL to access udc sysfs nodes
+
+	external/cldr changed from 412929f8652bc3df352af8c9084338ed836d4360 to fed3f41f799a5c865a8dd0437f4df0c2a6654cef
+		[+]   DO NOT MERGE Update Android CLDR data from 2026c to 2026e. [C]
+		[+]   Update Android CLDR data from 2026b to 2026c.
+		[+]   Android patch: tzdata2026b rev 2 updates.
+		[+]   Android-patch: move America/Vancouver to America_Mountain.
+		[+]   Android patch: tzdata2026b updates.
+
+	external/conscrypt changed from 98b5842746b92120e30ba3ddc8b1f975b8b7f897 to 7d70588493fa4561f3050abe41ab1c6b5fdac712
+		[+]   Remove Chunghwa and NetLock CAs
+		[+]   Update root certificates to NSS_3_124_RTM for APEX
+		[+]   Remove emSign Root CA - G1
+
+	external/icu changed from 00c713278f65a4db343c388f0c4f8501f70387b9 to e4e9fb105b01b154d6db0a194808fb3c2f1eb9c4
+		[+]   DO NOT MERGE Update Android ICU data from 2026e to 2026f. [C]
+		[+]   DO NOT MERGE Update Android ICU data from 2026c to 2026e. [C]
+		[+]   Update Android ICU data from 2026b to 2026c.
+		[+]   Update Android to tzdb 2026b rev 2.
+		[+]   TZDB 2026b follow-up updates.
+		[+]   Update Android to tzdb 2026b
+
+	external/rust/crates/openssl changed from 4dcd52051b37d6319ad67daa6aa9174d94d1015c to da16c5d31d4b25e2d434b74058fa0862935a268f
+		[+]   Allow keystore2 to link libopenssl
+
+	external/skia changed from 508606366e71a3daa933a4e08bc49b84e387ec18 to 8829543384d922626ac7b80af0109bc5406ba979
+		[+]   [ganesh] Disable the tessellation path renderer on Adreno 508
+
+	frameworks/av changed from 1e662abb49252508b976e70f4922f48491b03803 to f621586d5abe4619e81675f394a039436a6d43a0
+		[+]   AudioFlinger: Keep session effects aligned with spatializer buffers
+
+	frameworks/base changed from 33898299d45f97b9fff1d92d54eaf020831f358e to 45d4ead4974bab1a2e44ca77e10714ed47e765ad
 		[-]   New crowdin updates (#1392)
 		[-]   Update Crowdin configuration file
 		[-]   core: trickystore: Implement the keystore2 certificate post-processor
@@ -67,7 +247,6 @@ changed projects :
 		[-]   SystemUI: screenrecorder: handle missing video editor app
 		[-]   SystemUI: run scroll capture tile handling on main thread
 		[-]   fix NFC tile state for secondary users
-		[-]   fix missing notification backgrounds
 		[-]   fix upstream fingerprint mode change bug
 		[-]   fix ANR details link not working in profiles and in secondary users
 		[-]   don't auto-remove always-on VPN when its service becomes unresolvable
@@ -84,8 +263,6 @@ changed projects :
 		[-]   bugfix: lite APK parser didn't parse targetSdkVersion in some cases
 		[-]   services: Keep launcher and recents out of bubble mode
 		[-]   SystemUI: shade perf improvements
-		[-]   SystemUI: Fix per-frame blur RenderEffect recompilation causing jank
-		[-]   SystemUI: Fix blur trails during heads-up notification dismissal
 		[-]   SystemUI: Blur the power menu and match its sub-menus
 		[-]   DevicePolicyManagerService: Fix logoutUser() never succeeding
 		[-]   SystemUI: Guard UDFPS dim layer removal
@@ -102,7 +279,6 @@ changed projects :
 		[-]   Fix MtpDatabase multithreading NullPointerException
 		[-]   SettingsLib: Handle device settings providers rejecting the caller
 		[-]   services: Guard null task in launch-next-to-bubble policy
-		[-]   BackgroundBlurDrawable: Skip the resend before the first blur frame
 		[-]   am: Skip zram writeback for processes gone since their compaction
 		[-]   fix restored file mtime being set in seconds instead of milliseconds
 		[-]   SettingsProvider: Check JobScheduler availability before fetching its wrapper
@@ -200,15 +376,10 @@ changed projects :
 		[-]   custom_rom_hide: Adding apps filter hooks
 		[-]   SystemUI: Defer biometric prompt dim layer until finger down
 		[-]   SystemUI: Fix UDFPS dim layer opacity and animation cleanup
-		[-]   SystemUI: Notification blur fixes
-		[-]   SystemUI: Drop notification blur regions when the stack is hidden
-		[-]   SystemUI: Fix blur artifacts in shade and notifications
 		[-]   SystemUI: Fade lockscreen blur regions with the views that carry them
-		[-]   SystemUI: Fix flow for lockscreen blur
 		[-]   SystemUI: Fix the layout listener width check for UDFPS icon
 		[-]   SystemUI: Fix tunable leak in DeviceEntryIconView
 		[-]   SystemUI: Fix tunable leak for UDFPS custom icon
-		[-]   SystemUI: Debounce blur flows
 		[-]   SharedConnectivityService: Prevent NPE on SharedConnectivityService on GMS builds
 		[-]   SharedConnectivityManager: Don't crash on service registerCallback failure
 		[-]   fixup! SystemUI: Add auto brightness toggle in brightness slider in new compose QS
@@ -232,172 +403,3 @@ changed projects :
 		[-]   SystemUI: Add missing check for lens button in screenshot actions
 		[-]   crdroid: Apply DeviceConfig defaults before consumers start
 		[-]   ActionChain: Do not call collectExistenceChange if transition is null
-		[-]   core: AHardwareBuffer fixes for oplus camera
-		[-]   WindowWakeUpPolicy: Don't wake from lid when LID_BEHAVIOR is disabled
-		[-]   core: Harden DeadSystem paths for optional services
-		[-]   DropBox: skip spurious system_server_crash entries
-		[-]   core: Avoid DeadSystemException recursion when dropbox is unavailable
-		[-]   hwui: Bumping hwui shader cache for fewer fling stalls
-		[-]   Fix NavBar haptic feedback after Bluetooth device disconnect
-		[-]   Add Fix Bluetooth status display issue after power cycle
-		[-]   services: Add jit zygote priority thread params
-		[-]   services Add jit warmup threshold params
-		[-]   core: Fix dispatch detach window race
-		[-]   SystemUI: fixing keyguard locked rotation
-		[-]   Remove unconditional log in add()
-		[-]   pm: clear tracked changed states in PackageStateMutator
-		[-]   haptics: Allow to set predefined feedback for texture tick effect
-		[-]   services: Skipping atom stats pulling on none eng builds
-		[-]   services: Optimizing window rounded corners updates
-		[-]   services: Optimizing letterbox updates
-		[-]   services: Fixing letter box regression
-		[-]   services: Fixing window exit animation concurrency bug
-		[-]   services: Fixing high-res wallpaper performance issue
-		[-]   SystemUI: Caching tile viewmodels across qs fling
-		[-]   SystemUI: Deferring trimmemory on shade collapse
-		[-]   services: Reducing hinge angle sensor polling from 1000hz to normal
-		[-]   SystemUI: Fix leak and stale state in notification fade debounce
-		[-]   SystemUI: Debouncing notification fade layer changes during fling
-		[-]   SystemUI: Debouncing wallpaper color extraction on shade dim
-		[-]   SystemUI: charging: harden charging ripple cleanup against stale callbacks [1/2]
-		[-]   SystemUI: Fix bluetooth battery level icon in status bar
-		[-]   Fix NPE in JobServiceContext.handleOpTimeoutLocked()
-		[-]   Fix memory leak in car service
-		[-]   MediaRouterService: fix A2DP incorrectly suppressed on USB disconnect
-		[-]   Fix media duration calculation for HTTP streams larger than 2GB
-		[-]   use shared bitmaps in MediaMetadata to avoid Binder failures
-		[-]   SystemUI: Prevent indicator text cutting off in biometric prompt
-		[-]   SystemUI: UdfpsHelper: Check if view is attached before updating layout
-		[-]   services: Add log dump for Reality Display engine
-		[-]   services: Refactor Reality Display engine
-		[-]   services: Introduce Reality Display engine [1/2]
-		[-]   SystemUI: Add blur QS tile
-		[-]   SystemUI: Disable tile squishiness animation during QS expansion
-		[-]   SystemUI: Add volume slider and ringer mode in QS panel
-		[-]   SystemUI: Hide notifications when quickly expanding QS
-		[-]   core: hide clone targets from regular Open with
-		[-]   SystemUI: Fix slider haptic issue
-		[-]   base: Allow locking tasks to recents [1/2]
-		[-]   core: Fixing zygote socket session leak
-		[-]   base: Fixing wallpaper token leak
-		[-]   SystemUI: Fix connectivity callbackhandler regressions
-		[-]   SystemUI: Fix computeChargeTimeRemaining regression
-		[-]   SystemUI: Fit compact QS tiles to dense grids
-		[-]   SystemUI: Add animation styles for QS tile toggle
-		[-]   SystemUI: Prevent UDFPS screen flash during sleep transition
-		[-]   Add perf activity anim override
-		[-]   base: Add an icon for NR_SA (5G Standalone) data connection
-		[-]   SystemUI: Refresh system icons on theme change
-		[-]   base: Fix themed battery state colors
-		[-]   SystemUI: Add back gesture, charging anim, battery themes support
-		[-]   Adding theme engine interface
-		[-]   SystemUI: Skipping overlays application on managed profiles
-		[-]   SystemUI: Apply wifi and signal icon styles last
-		[-]   AppOps: clean up async noted watchers with their registered UID
-		[-]   Fix duplicate callbacks during app-op mode reset
-		[-]   Fix transitions to black screen due to system_server anr when performing app preference Reset
-		[-]   AppOpsService: treat empty attribution tags as absent
-		[-]   SystemUI: DynamicBar: Lock screen and call card fixes
-		[-]   SystemUI: DynamicBar: Show earbud charging state
-		[-]   SystemUI: DynamicBar: Start call timer on connect
-		[-]   SystemUI: DynamicBar: Offer the CallStyle buttons
-		[-]   SystemUI: DynamicBar: Stop idle animations redrawing the status bar
-		[-]   SystemUI: DynamicBar: Dynamic Island mode, morphing panel and synced lyrics
-		[-]   SystemUI: DynamicBar: Hide notification icons while the chip shows
-		[-]   SystemUI: DynamicBar: Fix focus steal and keyboard races in reply
-		[-]   SystemUI: DynamicBar: Fix notification list and signature tracking
-		[-]   SystemUI: DynamicBar: Ignore torch events while a call is ringing
-		[-]   SystemUI: DynamicBar: Media, notification and performance fixes
-		[-]   SystemUI: DynamicBar: Complete redesign with blur surfaces
-		[-]   SystemUI: Improve captions button disabled state background in volume dialog
-		[-]   SystemUI: media: Fix NPE when there is no artwork
-		[-]   SystemUI: tuner: Update statusbar tuner icons
-		[-]   SystemUI: Follow material expressive icons for status bar tuner
-		[-]   SystemUI: TunerActivity: Remove vibrate icon if not supported
-		[-]   SystemUI: ClockStyle: Re-evaluate large clock size after relayout
-		[-]   SystemUI: Fix custom lockscreen clocks across rotation
-		[-]   ClockStyle: switch to Lastochka font from astthillabeltaden
-		[-]   SystemUI: ClockStyle: Improvements and fixes
-		[-]   SystemUI: Check if custom clock is enabled in binder
-		[-]   SystemUI: Hide clock properly when clock style set
-		[-]   SystemUI: Add layout section for clock style
-		[-]   SystemUI: Introduce Clock face feature
-		[-]   SystemUI: Skip time updates on lockscreen clock outside keyguard
-		[-]   SystemUI: FlexClock: Read font from config_clockFontFamily
-		[-]   Update EGL context type from EGLDisplay to EGLContext
-		[-]   Avoid memory leak of activity in ExitTransitionCoordinator
-		[-]   SettingsTheme: Correctly theming AlertDialog with M3 colors
-		[-]   Avoid NPE in CriticalEventLog.saveLogToFileNow()
-		[-]   PhoneWindowManager: Initialize pending display groups as invalid
-		[-]   ActivityThread: Expect no connectivity service in isolated processes
-		[-]   SystemUI: Add gradient customization
-		[-]   base: Fix crash caused by back gesture on popup view
-		[-]   base: Add support for daily and weekly data usage cycles [1/2]
-		[-]   SystemUI: Add more indicators for text-only battery style
-		[-]   SystemUI: Add charging bolt indicator for text-only battery style
-		[-]   SystemUI: Add toggle for translucent notifications on lockscreen
-		[-]   SystemUI: Fix notification flicker with transluency enabled
-		[-]   SystemUI: Fix notification transparency issues
-		[-]   SystemUI: Add notification row transluency toggle
-		[-]   SystemUI: ConfigurationControllerImpl: Avoid NullPointerException
-		[-]   SystemUI: Fix concurrent modification exception on config change
-		[-]   SystemUI: Fix imageloader spam in BrightnessSliderViewModel
-		[-]   Fix SecurityException crash when setting wallpaper from Google Photos
-		[-]   fix system_server crash in NotificationHistory.getPooledStringsToWrite()
-		[-]   fix system_server crash in NotificationHistoryProtoHelper
-		[-]   SystemUI: Allow ambient wallpaper on pulsing
-		[-]   preventing media album bitmaps from impacting performance
-		[-]   appops: skip ops for invalid null package during state serialization
-		[-]   Revert "Null safe package name in AppOps writeState"
-		[-]   fixing configuration controller crash
-		[-]   fixing contacts apps crash
-		[-]   SystemUI: Fix keyguard back button background
-		[-]   Fix NullPointerException in PackageManagerService
-		[-]   Reduce unnecessary calls to getLatestVsyncEventData
-		[-]   ViewGroup: null-check child in dispatchDraw to avoid NPE
-		[-]   Fix RuntimeXfermode native memory leaks
-		[-]   SystemUI: Hide data switch tile on non-voice capable devices
-		[-]   Fix index out of bounds exception in HandwritingModeController.
-		[-]   SystemUI: Prevent ShadeListBuilder illegal state on notification dump
-		[-]   SystemUI: Prevent NotifCollection illegal state on notification dump
-		[-]   SystemUI: Fix stale colors on power menu after UI mode change
-		[-]   CpuMonitorService: reduce cache size
-		[-]   SystemUI: Allow devices to disable 5G toggle
-		[-]   SystemUI: Introduce 5G toggle in internet connectivity dialog
-		[-]   SystemUI: Add hotspot toggle in QS internet dialog
-		[-]   Optimize the DateTimeView logic time consumption when updating the Ui main thread time
-		[-]   SystemUI: Add margin above small clock in lockscreen
-		[-]   fix NullPointerException in Animator:callOnList
-		[-]   don't remove app widgets from user's home screen when the user stops
-		[-]   SystemUI: Constrain keyguard indication area burn-in offset
-		[-]   AudioService: Cancel old toasts when switching ringer mode
-		[-]   SystemUI: Fix Internet Tile showing no service
-		[-]   frameworks/base: Import Xiaomi Image Tags defenitions
-		[-]   SystemUI: write initial value of SHOW_QR_CODE_SCANNER_SETTING on first call
-		[-]   SystemUI: Use privacy_chip_background for charger indicator bg
-		[-]   base: Add support for application downgrade [1/2]
-		[-]   base: Add option to cycle through ringer modes [1/3]
-		[-]   base: Allow disabling private DNS for VPN [1/2]
-		[-]   GameManager: Apply settings permissions to the backing file
-		[-]   core: Mark DISPLAY_STATE_CHANGED as protected broadcast
-		[-]   SystemUI: Fix AmbientIndicationCoreStartable re-entry guard
-		[-]   SystemUI: Port Pixel Lockscreen Now Playing
-		[-]   SystemUI: Keep Bluetooth battery queries off the main thread
-		[-]   SystemUI: Fix UI freeze on Bluetooth state changes
-		[-]   SystemUI: Make FlashlightListener strength callback default
-		[-]   SystemUI: Hide ticks on flashlight slider
-		[-]   SystemUI: Improve flashlight strength control UX
-		[-]   SystemUI: Make flashlight tile use real levels
-		[-]   SystemUI: Changing the logic of the flashlight tile
-		[-]   SystemUI: Add flashlight strength control
-		[-]   CachedAppOptimizer: don't crash system_server on kernels without memcg reclaim
-		[-]   CachedAppOptimizer: skip unsupported system memcg compaction
-		[-]   CachedAppOptimizer: Initialize compactProfile and compactTime
-		[-]   CachedAppOptimizer: Fix persistent compact skipped
-		[-]   CachedAppOptimizer: Set thread group to background
-		[-]   CachedAppOptimizer: Fix FULL memcg compaction validation
-		[-]   CachedAppOptimizer: Pageout File pages during system compaction
-		[-]   Update CE storage handling in StorageManagerService
-		[-]   core: add guard to null ResourcesImpl log spam
-		[-]   media: disable noisy exifinterface logs
-		[-]   base: Migrate to MaterialExpressiveTheme
