@@ -1,4 +1,4 @@
-crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-19 06:16 UTC
+crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-19 15:25 UTC
 Android 17.0 (CP2A.260605.016), security patch 2026-12-01
 Vanadium WebView 159.0.8154.112.0 (source: https://github.com/GrapheneOS/Vanadium/tree/159.0.8154.112.0, Chromium 159.0.8154.112)
 GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
@@ -6,14 +6,119 @@ GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
 
 changed projects : 
 
-	device/nothing/Pong changed from 7ec738c752e9b6f5720242bcb46742f469f48a35 to fe5347d28da650a1e173793316315f8b752b019d
-		[+]   Pong: Make the Glyph the notification light
+	device/nothing/Pong changed from fe5347d28da650a1e173793316315f8b752b019d to 82e0ea0b04f23f52553673d915b332c353f7e266
+		[+]   Pong: Keep the RCS ImsService available, and show why it is not
 
-	packages/apps/ParanoidGlyphPhone2 changed from f1322767fb9e5420c89cb6262e91e1c2aeeb1bf4 to 5757204be0f70cdfa6b78e49b18a52784a52f316
-		[+]   ParanoidGlyphPhone2: Be the system notification light
-		[+]   ParanoidGlyphPhone2: Add a Lights HAL that relays to the Glyph
+	frameworks/base changed from 45d4ead4974bab1a2e44ca77e10714ed47e765ad to d7bc4e35f7d992c7a0749cfee70463775169979d
+		[-]   Sensors permission: don't auto-grant it to newly installed apps by default
+		[-]   api: lint baseline for SpecialRuntimePermAppUtils
+		[-]   bugfix: automatic notification permission request breaks in some cases
+		[-]   delay activation of the Allow button in USB ADB confirmation dialog
+		[-]   stop auto-granting location to system browsers
+		[-]   add app install dialog checkbox for skipping INTERNET perm pre-grant
+		[-]   allow PackageInstaller to use platform APIs
+		[-]   NetworkPolicy: don't firewall new apps that lack INTERNET
+		[-]   don't run jobs that need connectivity in apps that lack INTERNET perm
+		[-]   make INTERNET into a special runtime permission
+		[-]   notify the user when sensors access is denied by OTHER_SENSORS perm
+		[-]   add special runtime permission for other sensors
+		[-]   infrastructure for special runtime permissions
+		[-]   api: lint baselines for the shared GrapheneOS base APIs
+		[-]   infrastructure for spoofing self permission checks
+		[-]   gosps: support for per-app GrapheneOS-specific persistent state
+		[-]   add helper class for launching non-standard Settings intents
+		[-]   AppBindArgs: infrastructure for passing extra args to app process init
+		[-]   add hooks for modifying PackageManagerService behavior
+		[-]   add helpers for system_server extensions
+		[-]   add system package check methods to PackageUtils
+		[-]   add constants for some system package names
+		[-]   make Context.getUser() part of system API
+		[-]   add getContext() method to ContentResolver
+		[-]   add getter for PackageManagerService.mContext
+		[-]   mark UserHandle#get{Uid, UserId} as module SystemApi
+		[-]   SettingsLib: add support for extending permission toggle UIs
+		[-]   SettingsLib: allow Permission APEX to use ActionButtons and MainSwitch
+		[-]   AppCopyHelper: Extend SelectableAppInfo fields with info stored from ApplicationInfo
+		[-]   Enforce setting to disallow delayed locking for user when stopped/locked
+		[-]   Definition of setting to disallow delayed locking on user stop or lock
+		[-]   Set quiet mode and stop certain profiles when its parent user is starting or stopping
+		[-]   bugfix: appropriately set quiet mode when being enabled/disabled
+		[-]   Lock cached profiles that delay locking of storage when parent user is stopped
+		[-]   Always cache users that delay storage locking
+		[-]   add Private space support in secondary users
+		[-]   AppCopyHelper: store Context argument as a field
+		[-]   SettingsProvider: keep "add users when locked" forced off
+		[-]   fix multi-user screen recording handling
+		[-]   Support forwarding notifications from other users
+		[-]   SystemUI: offer user switcher sign-out without the removed aconfig flag
+		[-]   Reapply "Add sign out option to user switcher"
+		[-]   SystemUI: enable UserManager logout support
+		[-]   SystemUI: apply "Add users from lock screen" setting to guest users
+		[-]   prevent recycling user IDs
+		[-]   set max number of running users based on total memory size
+		[+]   SystemUI: SmartPixel: keep the UDFPS sensor area clear
+		[+]   Sensors permission: don't auto-grant it to newly installed apps by default
+		[+]   api: lint baseline for SpecialRuntimePermAppUtils
+		[+]   bugfix: automatic notification permission request breaks in some cases
+		[+]   delay activation of the Allow button in USB ADB confirmation dialog
+		[+]   stop auto-granting location to system browsers
+		[+]   add app install dialog checkbox for skipping INTERNET perm pre-grant
+		[+]   allow PackageInstaller to use platform APIs
+		[+]   NetworkPolicy: don't firewall new apps that lack INTERNET
+		[+]   don't run jobs that need connectivity in apps that lack INTERNET perm
+		[+]   make INTERNET into a special runtime permission
+		[+]   notify the user when sensors access is denied by OTHER_SENSORS perm
+		[+]   add special runtime permission for other sensors
+		[+]   infrastructure for special runtime permissions
+		[+]   api: lint baselines for the shared GrapheneOS base APIs
+		[+]   infrastructure for spoofing self permission checks
+		[+]   gosps: support for per-app GrapheneOS-specific persistent state
+		[+]   add helper class for launching non-standard Settings intents
+		[+]   AppBindArgs: infrastructure for passing extra args to app process init
+		[+]   add hooks for modifying PackageManagerService behavior
+		[+]   add helpers for system_server extensions
+		[+]   add system package check methods to PackageUtils
+		[+]   add constants for some system package names
+		[+]   make Context.getUser() part of system API
+		[+]   add getContext() method to ContentResolver
+		[+]   add getter for PackageManagerService.mContext
+		[+]   mark UserHandle#get{Uid, UserId} as module SystemApi
+		[+]   SettingsLib: add support for extending permission toggle UIs
+		[+]   SettingsLib: allow Permission APEX to use ActionButtons and MainSwitch
+		[+]   AppCopyHelper: Extend SelectableAppInfo fields with info stored from ApplicationInfo
+		[+]   Enforce setting to disallow delayed locking for user when stopped/locked
+		[+]   Definition of setting to disallow delayed locking on user stop or lock
+		[+]   Set quiet mode and stop certain profiles when its parent user is starting or stopping
+		[+]   bugfix: appropriately set quiet mode when being enabled/disabled
+		[+]   Lock cached profiles that delay locking of storage when parent user is stopped
+		[+]   Always cache users that delay storage locking
+		[+]   add Private space support in secondary users
+		[+]   AppCopyHelper: store Context argument as a field
+		[+]   SettingsProvider: keep "add users when locked" forced off
+		[+]   fix multi-user screen recording handling
+		[+]   Support forwarding notifications from other users
+		[+]   SystemUI: offer user switcher sign-out without the removed aconfig flag
+		[+]   Reapply "Add sign out option to user switcher"
+		[+]   SystemUI: enable UserManager logout support
+		[+]   SystemUI: apply "Add users from lock screen" setting to guest users
+		[+]   prevent recycling user IDs
+		[+]   set max number of running users based on total memory size
+		[+]   New crowdin updates (#1397)
 
-	system/extras changed from fd024b338ec15548c888762f73186cc77404a687 to 8ba4bc7997479090a0a4816c1296a6d6f58bf073
-		[+]   libfscrypt: Link the policy regression test with liblogwrap
-		[+]   libfscrypt: Verify existing v2 policies from before the PAD_32 switch
+	packages/apps/GameSpace changed from 1fa86bbaaf212286036fb5ab53833a58202233e7 to 3f58a1eff7b9c7ba6a09003a5835487e6adcf29f
+		[+]   New crowdin updates (#171)
+
+	packages/apps/Launcher3 changed from ee6e706caa7aafb825f37e9ab87e87e6658a2c0d to 4541f91233cec925b3493e499cac1c5c02116ae4
+		[+]   New crowdin updates (#575)
+
+	packages/apps/crDroidSettings changed from 5621bc5007a0820bbaaa96223d6d92f3dbf8f670 to 26c20fec3f94986736352618c17626d2a93a5712
+		[+]   New crowdin updates (#1372)
+
+	packages/resources/apps changed from 8c7bedc8b7aa09f6f3b31f1bfe05aa7e4b4c4fea to 5568433a1b212eaaf25be51aeca0222de4bd32ac
+		[+]   New crowdin updates (#26)
+
+	vendor/themes changed from 4caec29fa3c707e6400d11023cfbb5284de2cbe2 to a718932b199f40601a20c56329be83e6ec76187d
+		[+]   themes: Move icon packs to their own catalog
+		[+]   themes: Move Wi-Fi icons to their own catalog
+		[+]   themes: Move signal icons to their own catalog
 
