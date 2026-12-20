@@ -1,4 +1,4 @@
-crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-19 06:16 UTC
+crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-20 00:43 UTC
 Android 17.0 (CP2A.260605.016), security patch 2026-12-01
 Vanadium WebView 159.0.8154.112.0 (source: https://github.com/GrapheneOS/Vanadium/tree/159.0.8154.112.0, Chromium 159.0.8154.112)
 GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
@@ -6,14 +6,256 @@ GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
 
 changed projects : 
 
-	device/nothing/Pong changed from 7ec738c752e9b6f5720242bcb46742f469f48a35 to fe5347d28da650a1e173793316315f8b752b019d
+	device/nothing/Pong changed from 82e0ea0b04f23f52553673d915b332c353f7e266 to 7c02b3d99b9a84c0ea074cb59982d22584c4a43e
+		[-]   Pong: Keep the RCS ImsService available, and show why it is not
+		[-]   Pong: Make the Glyph the notification light
+		[-]   Pong: Ship GrapheneOS Camera and PDF Viewer
+		[-]   Pong: Ship the RCS ImsService and declare single registration
+		[-]   Pong: Add the RCS stack sources
+		[-]   Pong: raise the maximum number of users to 32
+		[-]   Pong: Ship Vanadium WebView and the GrapheneOS App Store
+		[-]   Pong: Pin firmware to Pong_B4.1-261014-1615
+		[-]   Pong: Prepare AVB for a custom-key bootloader relock
+		[-]   Pong: Add RcsProbe
+		[-]   Pong: overlay: Leave the device RCS ImsService unset
+		[-]   Pong: point Updater at the personal OTA repo
+		[-]   Pong: drop the UdfpsAnimations pack
+		[-]   Pong: store vendor EROFS uncompressed
+		[-]   Pong: Enable crDroid face unlock and UDFPS customizations
+		[-]   Pong: Pin firmware to Pong_B4.1-260618-1026
+		[-]   Pong : added firmware
+		[-]   Pong: Setup firmware extraction
+		[-]   Pong: sepolicy: Fix Bluetooth crash on initialization
+		[-]   Pong: extract-files: Fix syntax error in libwfdservice fixup
+		[+]   Pong: Allowlist the privileged permissions of the RCS connector and LineageParts
+		[+]   Pong: Keep the RCS ImsService available, and show why it is not
 		[+]   Pong: Make the Glyph the notification light
+		[+]   Pong: Ship GrapheneOS Camera and PDF Viewer
+		[+]   Pong: Ship the RCS ImsService and declare single registration
+		[+]   Pong: Add the RCS stack sources
+		[+]   Pong: raise the maximum number of users to 32
+		[+]   Pong: Ship Vanadium WebView and the GrapheneOS App Store
+		[+]   Pong: Pin firmware to Pong_B4.1-261014-1615
+		[+]   Pong: Prepare AVB for a custom-key bootloader relock
+		[+]   Pong: Add RcsProbe
+		[+]   Pong: overlay: Leave the device RCS ImsService unset
+		[+]   Pong: point Updater at the personal OTA repo
+		[+]   Pong: drop the UdfpsAnimations pack
+		[+]   Pong: store vendor EROFS uncompressed
+		[+]   Pong: Enable crDroid face unlock and UDFPS customizations
+		[+]   Pong: Pin firmware to Pong_B4.1-260618-1026
+		[+]   Pong : added firmware
+		[+]   Pong: Setup firmware extraction
+		[+]   Pong: sepolicy: Fix Bluetooth crash on initialization
+		[+]   Pong: extract-files: Fix syntax error in libwfdservice fixup
+		[+]   Pong: Reduce foreground GC frequency
+		[+]   Pong: powerhint: Add cold launch, fling, install and IME boosts
 
-	packages/apps/ParanoidGlyphPhone2 changed from f1322767fb9e5420c89cb6262e91e1c2aeeb1bf4 to 5757204be0f70cdfa6b78e49b18a52784a52f316
-		[+]   ParanoidGlyphPhone2: Be the system notification light
-		[+]   ParanoidGlyphPhone2: Add a Lights HAL that relays to the Glyph
+	frameworks/base changed from d7bc4e35f7d992c7a0749cfee70463775169979d to a084fc8f12ce7beafaf81347a42811e2f32a27df
+		[-]   SystemUI: SmartPixel: keep the UDFPS sensor area clear
+		[-]   Sensors permission: don't auto-grant it to newly installed apps by default
+		[-]   api: lint baseline for SpecialRuntimePermAppUtils
+		[-]   bugfix: automatic notification permission request breaks in some cases
+		[-]   delay activation of the Allow button in USB ADB confirmation dialog
+		[-]   stop auto-granting location to system browsers
+		[-]   add app install dialog checkbox for skipping INTERNET perm pre-grant
+		[-]   allow PackageInstaller to use platform APIs
+		[-]   NetworkPolicy: don't firewall new apps that lack INTERNET
+		[-]   don't run jobs that need connectivity in apps that lack INTERNET perm
+		[-]   make INTERNET into a special runtime permission
+		[-]   notify the user when sensors access is denied by OTHER_SENSORS perm
+		[-]   add special runtime permission for other sensors
+		[-]   infrastructure for special runtime permissions
+		[-]   api: lint baselines for the shared GrapheneOS base APIs
+		[-]   infrastructure for spoofing self permission checks
+		[-]   gosps: support for per-app GrapheneOS-specific persistent state
+		[-]   add helper class for launching non-standard Settings intents
+		[-]   AppBindArgs: infrastructure for passing extra args to app process init
+		[-]   add hooks for modifying PackageManagerService behavior
+		[-]   add helpers for system_server extensions
+		[-]   add system package check methods to PackageUtils
+		[-]   add constants for some system package names
+		[-]   make Context.getUser() part of system API
+		[-]   add getContext() method to ContentResolver
+		[-]   add getter for PackageManagerService.mContext
+		[-]   mark UserHandle#get{Uid, UserId} as module SystemApi
+		[-]   SettingsLib: add support for extending permission toggle UIs
+		[-]   SettingsLib: allow Permission APEX to use ActionButtons and MainSwitch
+		[-]   AppCopyHelper: Extend SelectableAppInfo fields with info stored from ApplicationInfo
+		[-]   Enforce setting to disallow delayed locking for user when stopped/locked
+		[-]   Definition of setting to disallow delayed locking on user stop or lock
+		[-]   Set quiet mode and stop certain profiles when its parent user is starting or stopping
+		[-]   bugfix: appropriately set quiet mode when being enabled/disabled
+		[-]   Lock cached profiles that delay locking of storage when parent user is stopped
+		[-]   Always cache users that delay storage locking
+		[-]   add Private space support in secondary users
+		[-]   AppCopyHelper: store Context argument as a field
+		[-]   SettingsProvider: keep "add users when locked" forced off
+		[-]   fix multi-user screen recording handling
+		[-]   Support forwarding notifications from other users
+		[-]   SystemUI: offer user switcher sign-out without the removed aconfig flag
+		[-]   Reapply "Add sign out option to user switcher"
+		[-]   SystemUI: enable UserManager logout support
+		[-]   SystemUI: apply "Add users from lock screen" setting to guest users
+		[-]   prevent recycling user IDs
+		[-]   set max number of running users based on total memory size
+		[+]   SystemUI: SmartPixel: keep the UDFPS sensor area clear
+		[+]   Sensors permission: don't auto-grant it to newly installed apps by default
+		[+]   api: lint baseline for SpecialRuntimePermAppUtils
+		[+]   bugfix: automatic notification permission request breaks in some cases
+		[+]   delay activation of the Allow button in USB ADB confirmation dialog
+		[+]   stop auto-granting location to system browsers
+		[+]   add app install dialog checkbox for skipping INTERNET perm pre-grant
+		[+]   allow PackageInstaller to use platform APIs
+		[+]   NetworkPolicy: don't firewall new apps that lack INTERNET
+		[+]   don't run jobs that need connectivity in apps that lack INTERNET perm
+		[+]   make INTERNET into a special runtime permission
+		[+]   notify the user when sensors access is denied by OTHER_SENSORS perm
+		[+]   add special runtime permission for other sensors
+		[+]   infrastructure for special runtime permissions
+		[+]   api: lint baselines for the shared GrapheneOS base APIs
+		[+]   infrastructure for spoofing self permission checks
+		[+]   gosps: support for per-app GrapheneOS-specific persistent state
+		[+]   add helper class for launching non-standard Settings intents
+		[+]   AppBindArgs: infrastructure for passing extra args to app process init
+		[+]   add hooks for modifying PackageManagerService behavior
+		[+]   add helpers for system_server extensions
+		[+]   add system package check methods to PackageUtils
+		[+]   add constants for some system package names
+		[+]   make Context.getUser() part of system API
+		[+]   add getContext() method to ContentResolver
+		[+]   add getter for PackageManagerService.mContext
+		[+]   mark UserHandle#get{Uid, UserId} as module SystemApi
+		[+]   SettingsLib: add support for extending permission toggle UIs
+		[+]   SettingsLib: allow Permission APEX to use ActionButtons and MainSwitch
+		[+]   AppCopyHelper: Extend SelectableAppInfo fields with info stored from ApplicationInfo
+		[+]   Enforce setting to disallow delayed locking for user when stopped/locked
+		[+]   Definition of setting to disallow delayed locking on user stop or lock
+		[+]   Set quiet mode and stop certain profiles when its parent user is starting or stopping
+		[+]   bugfix: appropriately set quiet mode when being enabled/disabled
+		[+]   Lock cached profiles that delay locking of storage when parent user is stopped
+		[+]   Always cache users that delay storage locking
+		[+]   add Private space support in secondary users
+		[+]   AppCopyHelper: store Context argument as a field
+		[+]   SettingsProvider: keep "add users when locked" forced off
+		[+]   fix multi-user screen recording handling
+		[+]   Support forwarding notifications from other users
+		[+]   SystemUI: offer user switcher sign-out without the removed aconfig flag
+		[+]   Reapply "Add sign out option to user switcher"
+		[+]   SystemUI: enable UserManager logout support
+		[+]   SystemUI: apply "Add users from lock screen" setting to guest users
+		[+]   prevent recycling user IDs
+		[+]   set max number of running users based on total memory size
+		[+]   SystemUI: Refresh QS icons when overlays change
+		[+]   base: Drop Settings font and emoji privapp permissions
 
-	system/extras changed from fd024b338ec15548c888762f73186cc77404a687 to 8ba4bc7997479090a0a4816c1296a6d6f58bf073
-		[+]   libfscrypt: Link the policy regression test with liblogwrap
-		[+]   libfscrypt: Verify existing v2 policies from before the PAD_32 switch
+	packages/apps/Settings changed from 74cb01a0e26f7824393c7e3398c0585cd3af6bc3 to 376c486b4f576a8b0a679de986899efaf987b284
+		[-]   Sensors auto-grant toggle: use the platform default (off)
+		[-]   AppDataUsage: make "Allow network access" control the INTERNET permission
+		[-]   add a toggle for auto-grants of OTHER_SENSORS permission
+		[-]   Settings to toggle disallowing delayed storage locking on private profiles
+		[-]   Port UI for "Install available apps" to private profile
+		[-]   warn about private space hiding limitations
+		[-]   inherit user restrictions from full user to its Private space
+		[-]   ProfileSelectFragment: adjust 16 QPR3's canHaveProfile logic until profiles_for_all
+		[-]   ProfileSelectFragment: add clarifying comment about UserHandle#myUserId
+		[-]   Helper class for Install Available apps feature
+		[-]   tmp: Disable auto-locking of private profiles for secondary users
+		[-]   Update utility methods with some full users supporting some profile types
+		[-]   Set Private Space settings visible to secondary users now it's supported
+		[-]   Disable app copying preference when the user has DISALLOW_INSTALL_APPS restriction
+		[-]   UserManager settings for running in background
+		[-]   UserManager settings for apps installs and updates
+		[-]   UserManager enable "install available apps"
+		[-]   Factor out common code for reading/writing UserManager restrictions
+		[-]   Remove "Add users from lock screen" setting
+		[-]   add a per-user setting for forwarding censored notifs
+		[+]   Sensors auto-grant toggle: use the platform default (off)
+		[+]   AppDataUsage: make "Allow network access" control the INTERNET permission
+		[+]   add a toggle for auto-grants of OTHER_SENSORS permission
+		[+]   Settings to toggle disallowing delayed storage locking on private profiles
+		[+]   Port UI for "Install available apps" to private profile
+		[+]   warn about private space hiding limitations
+		[+]   inherit user restrictions from full user to its Private space
+		[+]   ProfileSelectFragment: adjust 16 QPR3's canHaveProfile logic until profiles_for_all
+		[+]   ProfileSelectFragment: add clarifying comment about UserHandle#myUserId
+		[+]   Helper class for Install Available apps feature
+		[+]   tmp: Disable auto-locking of private profiles for secondary users
+		[+]   Update utility methods with some full users supporting some profile types
+		[+]   Set Private Space settings visible to secondary users now it's supported
+		[+]   Disable app copying preference when the user has DISALLOW_INSTALL_APPS restriction
+		[+]   UserManager settings for running in background
+		[+]   UserManager settings for apps installs and updates
+		[+]   UserManager enable "install available apps"
+		[+]   Factor out common code for reading/writing UserManager restrictions
+		[+]   Remove "Add users from lock screen" setting
+		[+]   add a per-user setting for forwarding censored notifs
+		[+]   Settings: Add back gesture arrow style shortcut
+		[+]   Settings: Drop font and emoji permissions
+
+	packages/apps/ThemeStore changed from 5f710ce20573105945af2e2c5a9da460d8e70ba2 to 7bfb2f10460653e14933a2217a21df4dc4621911
+		[-]   ThemeStore: Enable R8 optimization and drop unused libs
+		[-]   ThemeStore: Update repository path
+		[-]   ThemeStore: Update gson library
+		[-]   Merge pull request #1 from Oneplus13T-AOSP/16.0
+		[-]   ThemeStore: Add Korean translation
+		[-]   ThemeStore: Add Vietnamese translation
+		[-]   ThemeStore: Add Russian translation
+		[-]   ThemeStore: Exclude more prebuild overlays
+		[-]   ThemeStore: Add more battery style previews
+		[-]   ThemeStore: Switch to new json version
+		[-]   ThemeStore: Fix themes category secure settings synchronization
+		[-]   ThemeStore: Fix navigation bar overlap
+		[-]   ThemeStore: UI and performance improvements
+		[-]   [enhancement] adding offline mode
+		[-]   adding charging animation | back gesture | battery themes
+		[-]   qpr2 ui | api update
+		[-]   Merge pull request #2 from Rve27/lineage-23.1
+		[-]   AxThemeStore: IconPackListScreen: Use Material 3 Expressive animation spec
+		[-]   Merge pull request #1 from Rve27/lineage-23.1
+		[-]   AxThemeStore: theme: Migrate to MaterialExpressiveTheme
+		[-]   [ax_themes] adding axIcons themed icons
+		[-]   hiding theme store from launcher
+		[-]   adding priv-app permissions
+		[-]   [ax_theme_engine] uploading theme store source code
+		[+]   ThemeStore: Allow overlays up to 16 MiB
+		[+]   ThemeStore: Add back gesture arrow styles picker
+		[+]   ThemeStore: Add charging animations picker
+		[+]   ThemeStore: Add battery styles picker
+		[+]   ThemeStore: Add icon packs picker
+		[+]   ThemeStore: Add Wi-Fi icons picker
+		[+]   ThemeStore: Add signal icons picker
+		[+]   ThemeStore: Add lock screen clock style picker
+		[+]   ThemeStore: Initial import with font and emoji pickers
+
+	packages/apps/crDroidSettings changed from 26c20fec3f94986736352618c17626d2a93a5712 to c3bda802837c6f22ba7f4db583998fb5c568647c
+		[+]   crDroidSettings: Remove AxThemeStore shortcut
+		[+]   crDroidSettings: Add back gesture arrow style strings
+		[+]   crDroidSettings: Add charging animation shortcut to UI
+		[+]   crDroidSettings: Add battery icon theme shortcut to status bar
+		[+]   crDroidSettings: Add system icon pack shortcut to UI
+		[+]   crDroidSettings: Add Wi-Fi icons shortcut to status bar
+		[+]   crDroidSettings: Add signal icons shortcut to status bar
+		[+]   crDroidSettings: Move custom clock style to ThemeStore
+		[+]   crDroidSettings: Move font and emoji pickers to ThemeStore
+
+	packages/resources/apps changed from 5568433a1b212eaaf25be51aeca0222de4bd32ac to 23d3091de7766c95552da5822ebde0bf61a5f2e7
+		[+]   resources: Add ThemeStore back gesture strings
+		[+]   resources: Add ThemeStore charging animations strings
+		[+]   resources: Add ThemeStore battery styles strings
+		[+]   resources: Add ThemeStore icon packs strings
+		[+]   resources: Add ThemeStore Wi-Fi icons strings
+		[+]   resources: Add ThemeStore signal icons strings
+		[+]   resources: Add ThemeStore clock style strings
+		[+]   resources: Add ThemeStore strings
+
+	vendor/lineage changed from 075a24091895bd705663d46dcc31af6d843f12fd to 422840923cdfa04541625029b7593854c4b2b696
+		[+]   crdroid: Update ThemeStore package
+
+	vendor/themes changed from a718932b199f40601a20c56329be83e6ec76187d to c513068a1d4a3206cb6beafb9e4e1e2a80b560d3
+		[+]   themes: Add UDFPS icons and animations catalogs
+		[+]   themes: Add Ember charging animation
+		[+]   themes: Move back gestures to their own catalog
+		[+]   themes: Move charging animations to their own catalog
+		[+]   themes: Move battery styles to their own catalog
 
