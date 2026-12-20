@@ -1,0 +1,2 @@
+# Releases the Updater feed skips (pong-port/ota/ota-recall.sh). tag, date (UTC), reason
+v13.2-20261219-1525	2026-12-20	boot loop: system_server refuses to start (org.pongport.rcs.ims requests MONITOR_DEFAULT_SMS_PACKAGE, which is not in the privileged-permission allowlist)
