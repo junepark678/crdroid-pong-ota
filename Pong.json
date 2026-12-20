@@ -4,12 +4,12 @@
             "maintainer": "junepark678",
             "oem": "Nothing",
             "device": "Phone (2)",
-            "filename": "crDroidAndroid-17.0-20261220-0043-Pong-v13.2.zip",
-            "download": "https://github.com/junepark678/crdroid-pong-ota/releases/download/v13.2-20261220-0043/crDroidAndroid-17.0-20261220-0043-Pong-v13.2.zip",
-            "timestamp": 1797727399,
-            "md5": "001107c2884e67c5e7534a401cc13da4",
-            "sha256": "08bfcbe4cc73e0bc4287cffe843f387e476384239368c940d9117a1bef774352",
-            "size": 2054425861,
+            "filename": "crDroidAndroid-17.0-20261220-0436-Pong-v13.2.zip",
+            "download": "https://github.com/junepark678/crdroid-pong-ota/releases/download/v13.2-20261220-0436/crDroidAndroid-17.0-20261220-0436-Pong-v13.2.zip",
+            "timestamp": 1797741375,
+            "md5": "4525074df77e1b644675f043cbc2e76b",
+            "sha256": "47800081f7c27a9e47366f13f8bfc2d3c2f4ce39a8d05db0693e7b7a2f135f6a",
+            "size": 2054432813,
             "version": "13.2",
             "os_patch_level": "2026-12-01",
             "os_sdk_level": 37,
@@ -24,7 +24,17 @@
             "telegram": "",
             "dt": "https://github.com/Pong-Development/device_nothing_Pong",
             "common-dt": "",
-            "kernel": "https://github.com/Pong-Development/kernel_nothing_sm8475"
+            "kernel": "https://github.com/Pong-Development/kernel_nothing_sm8475",
+            "incremental": {
+                "source_tag": "v13.2-20261220-0043",
+                "pre_device": "Pong",
+                "pre_build": "Nothing/Pong/Pong:12/SKQ1.250415.001/2604141749:user/release-keys",
+                "pre_build_incremental": "1797727399",
+                "filename": "crDroidAndroid-17.0-20261220-0436-Pong-v13.2-from-v13.2-20261220-0043.zip",
+                "size": 10707278,
+                "sha256": "5af6b72a13f28350f2c36e9afcb7c258c5b9c1af4187542221ccaf504f7db4c2",
+                "download": "https://github.com/junepark678/crdroid-pong-ota/releases/download/v13.2-20261220-0436/crDroidAndroid-17.0-20261220-0436-Pong-v13.2-from-v13.2-20261220-0043.zip"
+            }
         }
     ]
 }
