@@ -1,4 +1,4 @@
-crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-20 12:19 UTC
+crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-23 23:23 UTC
 Android 17.0 (CP2A.260605.016), security patch 2026-12-01
 Vanadium WebView 159.0.8154.112.0 (source: https://github.com/GrapheneOS/Vanadium/tree/159.0.8154.112.0, Chromium 159.0.8154.112)
 GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
@@ -6,7 +6,20 @@ GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
 
 changed projects : 
 
-	device/nothing/Pong changed from 87dfa822c52078d31f48652a76a0cfc271061d32 to 90c074a4bf3a2a2b6eb1d2fc71c3a88482edbed9
+	bootable/recovery changed from 497e86a601bd78409a6ab6bc7cea1b17d5bfde4a to 459419209833e8d20318f755aebfd61e75a10546
+		[+]   Merge 'lineage-24.0' into 17.0
+		[+]   minui: Prefer a fixed-rate mode over a VRR timing
+
+	device/lineage/atv changed from 328813d18505a565733f82b49a93ddd7964ef862 to 2384b0a24b682987af3890726a34871c1424f383
+		[+]   RemoteButtons: Keep remotes while Bluetooth is off
+		[+]   RemoteButtons: Open the button setup after pairing a remote
+		[+]   RemoteButtons: Check a new remote once it is bonded
+		[+]   RemoteButtons: Hide settings entry when remote is removed
+		[+]   atv: Build DocumentsUI
+
+	device/nothing/Pong changed from 90c074a4bf3a2a2b6eb1d2fc71c3a88482edbed9 to f066edae8dc010bcdf2fe1d5fa48e8870a207386
+		[-]   Pong: rcs: Use imsdaemon's 1-based slot ids, and keep asking after NOT_SUPPORTED
+		[-]   Pong: qa: Trust a QA-only adb key on the emulator QA product
 		[-]   Pong: rcs: Bundle android.hidl.base-V1.0-java in the RCS ImsService
 		[-]   Pong: Give rcs/ and RcsProbe/ their own Soong namespaces; add the emulator QA product
 		[-]   Pong: Allowlist the privileged permissions of the RCS connector and LineageParts
@@ -30,8 +43,8 @@ changed projects :
 		[-]   Pong: Setup firmware extraction
 		[-]   Pong: sepolicy: Fix Bluetooth crash on initialization
 		[-]   Pong: extract-files: Fix syntax error in libwfdservice fixup
-		[-]   Pong: Reduce foreground GC frequency
-		[-]   Pong: powerhint: Add cold launch, fling, install and IME boosts
+		[+]   Pong: power: Cap the CPU and GPU in Battery Saver
+		[+]   Pong: power: Let the GPU sleep sooner and shorten the touch boost
 		[+]   Pong: rcs: Use imsdaemon's 1-based slot ids, and keep asking after NOT_SUPPORTED
 		[+]   Pong: qa: Trust a QA-only adb key on the emulator QA product
 		[+]   Pong: rcs: Bundle android.hidl.base-V1.0-java in the RCS ImsService
@@ -57,10 +70,14 @@ changed projects :
 		[+]   Pong: Setup firmware extraction
 		[+]   Pong: sepolicy: Fix Bluetooth crash on initialization
 		[+]   Pong: extract-files: Fix syntax error in libwfdservice fixup
-		[+]   Pong: Fix OTG vendor_init denial and boot restore race
-		[+]   Pong: Reduce foreground GC frequency
+		[+]   Pong: Set cpu "runtime variant" to cortex-a76
+		[+]   Pong: Fix Wi-Fi controller TX levels array
+		[+]   Pong: set ro.surface_flinger.set_idle_timer_ms=500
 
-	frameworks/base changed from a084fc8f12ce7beafaf81347a42811e2f32a27df to dad06eca601071af62cd22907ec9b15684776f8d
+	device/qcom/sepolicy_vndr/legacy-um changed from 998badaf73480ec99142c59fb668c65af704264c to a505e31fda81ac3c619f18595d0d2ccc97657b58
+		[+]   sepolicy: Label multiimgoem/multiimgqti for trinket
+
+	frameworks/base changed from dad06eca601071af62cd22907ec9b15684776f8d to cbee4f05c753f791f60892b007afe8f38c7210db
 		[-]   SystemUI: SmartPixel: keep the UDFPS sensor area clear
 		[-]   Sensors permission: don't auto-grant it to newly installed apps by default
 		[-]   api: lint baseline for SpecialRuntimePermAppUtils
@@ -108,72 +125,281 @@ changed projects :
 		[-]   SystemUI: apply "Add users from lock screen" setting to guest users
 		[-]   prevent recycling user IDs
 		[-]   set max number of running users based on total memory size
-		[+]   SystemUI: SmartPixel: keep the UDFPS sensor area clear
-		[+]   Sensors permission: don't auto-grant it to newly installed apps by default
-		[+]   api: lint baseline for SpecialRuntimePermAppUtils
-		[+]   bugfix: automatic notification permission request breaks in some cases
-		[+]   delay activation of the Allow button in USB ADB confirmation dialog
-		[+]   stop auto-granting location to system browsers
-		[+]   add app install dialog checkbox for skipping INTERNET perm pre-grant
-		[+]   allow PackageInstaller to use platform APIs
-		[+]   NetworkPolicy: don't firewall new apps that lack INTERNET
-		[+]   don't run jobs that need connectivity in apps that lack INTERNET perm
-		[+]   make INTERNET into a special runtime permission
-		[+]   notify the user when sensors access is denied by OTHER_SENSORS perm
-		[+]   add special runtime permission for other sensors
-		[+]   infrastructure for special runtime permissions
-		[+]   api: lint baselines for the shared GrapheneOS base APIs
-		[+]   infrastructure for spoofing self permission checks
-		[+]   gosps: support for per-app GrapheneOS-specific persistent state
-		[+]   add helper class for launching non-standard Settings intents
-		[+]   AppBindArgs: infrastructure for passing extra args to app process init
-		[+]   add hooks for modifying PackageManagerService behavior
-		[+]   add helpers for system_server extensions
-		[+]   add system package check methods to PackageUtils
-		[+]   add constants for some system package names
-		[+]   make Context.getUser() part of system API
-		[+]   add getContext() method to ContentResolver
-		[+]   add getter for PackageManagerService.mContext
-		[+]   mark UserHandle#get{Uid, UserId} as module SystemApi
-		[+]   SettingsLib: add support for extending permission toggle UIs
-		[+]   SettingsLib: allow Permission APEX to use ActionButtons and MainSwitch
-		[+]   AppCopyHelper: Extend SelectableAppInfo fields with info stored from ApplicationInfo
-		[+]   Enforce setting to disallow delayed locking for user when stopped/locked
-		[+]   Definition of setting to disallow delayed locking on user stop or lock
-		[+]   Set quiet mode and stop certain profiles when its parent user is starting or stopping
-		[+]   bugfix: appropriately set quiet mode when being enabled/disabled
-		[+]   Lock cached profiles that delay locking of storage when parent user is stopped
-		[+]   Always cache users that delay storage locking
-		[+]   add Private space support in secondary users
-		[+]   AppCopyHelper: store Context argument as a field
-		[+]   SettingsProvider: keep "add users when locked" forced off
-		[+]   fix multi-user screen recording handling
-		[+]   Support forwarding notifications from other users
-		[+]   SystemUI: offer user switcher sign-out without the removed aconfig flag
-		[+]   Reapply "Add sign out option to user switcher"
-		[+]   SystemUI: enable UserManager logout support
-		[+]   SystemUI: apply "Add users from lock screen" setting to guest users
-		[+]   prevent recycling user IDs
-		[+]   set max number of running users based on total memory size
-		[+]   SystemUI: Center UDFPS animation on the sensor
-		[+]   SystemUI: Restore UDFPS animation speed
-		[+]   SystemUI: Load UDFPS icons and animations from theme overlays
-
-	packages/apps/ThemeStore changed from 7bfb2f10460653e14933a2217a21df4dc4621911 to cb3456881d268b7e4f5f69ac37babd0a0522b7f6
-		[+]   ThemeStore: Add app icon and README
-		[+]   ThemeStore: Add UDFPS icons and animations pickers
-
-	packages/apps/crDroidSettings changed from c3bda802837c6f22ba7f4db583998fb5c568647c to 161818e03aa1ad0b0360bdb7e48af11e1547e366
-		[+]   crDroidSettings: Move UDFPS icons and animations to ThemeStore
-
-	packages/resources/apps changed from 23d3091de7766c95552da5822ebde0bf61a5f2e7 to 7513d0ab9945eb9e6c83ef3e0c5c774ed0f5324d
-		[+]   resources: Add ThemeStore UDFPS strings
-
-	system/security changed from 56e806c099c3c6cdd5bb71b9e00e8331f797bdaf to 3e630ad51cd4242ee950fb5bc2aa25846190e6a6
-		[+]   keystore2: Return keystore-enforced tags at KEYSTORE level in software attestation
-
-	vendor/themes changed from b7f48e4809190d92fc4c287d113f57cc53c733a4 to f4a352906826967724071f221737dd60a8ce6b24
-		[+]   themes: Remove Genshin Impact UDFPS icons
-		[+]   themes: Remove anime UDFPS icons
-		[+]   themes: Clean up for crDroid Theme Repository
-
+		[-]   SystemUI: Center UDFPS animation on the sensor
+		[-]   SystemUI: Restore UDFPS animation speed
+		[-]   SystemUI: Load UDFPS icons and animations from theme overlays
+		[-]   SystemUI: Refresh QS icons when overlays change
+		[-]   base: Drop Settings font and emoji privapp permissions
+		[-]   New crowdin updates (#1397)
+		[-]   SystemUI: Pulse: Fix FFT polling chain races
+		[-]   SystemUI: Pulse: Keep Visualizer attached across UI transitions during playback
+		[-]   SystemUI: Protect the screen recording state broadcast
+		[-]   SystemUI: Keep screen capture inputs draining during mixed recording
+		[-]   SystemUI: Drop AxPlatformService
+		[-]   SystemUI: Let trusted apps request screen recording
+		[-]   hwui: Fix blender use-after-free from RuntimeXfermode leak fix
+		[-]   SystemUI: Don't auto-expand Dynamic Bar for calls during games
+		[-]   base: Rebrand GameSpace package to com.crdroid.gamespace
+		[-]   SystemUI: Keep the crDroid doze sensor service bound
+		[-]   SystemUI: Fix German translations
+		[-]   SystemUI: Keep QS tile gradient rounded during launch
+		[-]   New Crowdin updates (#1396)
+		[-]   New crowdin updates (#1392)
+		[-]   Update Crowdin configuration file
+		[-]   SystemUI: Release previous album art after the crossfade
+		[-]   SystemUI: Decode UDFPS animation frames on demand
+		[-]   SystemUI: Expose heap dumps to DUMP holders via a provider
+		[-]   SystemUI: Allow exporting a heap dump via dumpsys
+		[-]   custom_rom_hide: Update package filter list
+		[-]   trickystore: Detect legacy Keymaster HIDL version for attestation
+		[-]   core: Cache Looper thread interrupt compat change
+		[-]   wm: Apply display properties skipped during a transition
+		[-]   SystemUI: Ignore late AOD long-press on UDFPS after unlock
+		[-]   SystemUI: Don't spike shade expansion when collapsing from QS
+		[-]   services: Add 9 more screen off animations
+		[-]   Revert "pm: Report Mosey's Pixel signature to GMS"
+		[-]   SystemUI: Make power long press squeeze effect configurable
+		[-]   SystemUI: Show invocation effect for any power long press action
+		[-]   SystemUI: Enable power button assistant invocation effect
+		[-]   core: trickystore: Report legacy Keymaster attestation version without a KeyMint HAL
+		[-]   core: trickystore: Implement the keystore2 certificate post-processor
+		[-]   core: trickystore: Restore hardware generateKey for LEAF_HACK attestation
+		[-]   core: trickystore: Re-sign pre-existing attested chains for all TrickyStore targets
+		[-]   core: trickystore: Leave oversized attestation challenges to Keystore
+		[-]   core: trickystore: Isolate the TEE probe keystore alias
+		[-]   core: trickystore: Reject oversized and entity-bearing issuer XML
+		[-]   core: trickystore: Cap attested version below the module-hash gate
+		[-]   core: trickystore: Align attested OS version and patch with the spoofed build
+		[-]   core: trickystore: Attest a current KeyMint version for generated leaves
+		[-]   services: Handle single duration vibration patterns
+		[-]   Reduce log verbosity: Don't spam logcat
+		[-]   SystemUI: Pulse: Clear stale INSTANCE reference in destroy()
+		[-]   SystemUI: Size the keyguard clock from what the lockscreen will show
+		[-]   Add missing STORAGE_INTERNAL permission for BackupRestoreConfirmation
+		[-]   wm: Fix menu only opening once on legacy apps
+		[-]   services: Remove overlays whose files are gone
+		[-]   DeviceSettingServiceConnection: catch SecurityException from binder call
+		[-]   Fix crash when moving floating app to split screen
+		[-]   SystemUI: Survive tile components that no longer resolve
+		[-]   SystemUI: don't crash when the transition leash is released before cleanup
+		[-]   SystemUI: DynamicBar: Loop the island media bars instead of following audio
+		[-]   services: Add Blackhole screen off animation [1/2]
+		[-]   SystemUI: Pulse: Stop bass haptics capture when media isn't playing
+		[-]   SystemUI: Cache QS header image in a hardware layer
+		[-]   SystemUI: Don't leak RotationButtonController's settings observer
+		[-]   Display: Stop light sensor when switching to one-shot auto-brightness
+		[-]   Display: Delay one-shot auto-brightness sensor shutdown
+		[-]   KeyCombinationManager: Ignore keys outside registered chords
+		[-]   pm: Report Mosey's Pixel signature to GMS
+		[-]   SystemUI: DynamicBar: Track foreground app on the default display only
+		[-]   wm: Let LMOFreeform handle back on its task roots
+		[-]   core: trickystore: attest the current month when patch config is blank
+		[-]   SystemUI: Open the calendar when tapping the shade header date
+		[-]   SystemUI: Wrap content in full-height clock style layouts
+		[-]   SystemUI: ClockStyle: Keep stub sizing when re-inflating clocks
+		[-]   SystemUI: Keep the notification footer steady in split shade
+		[-]   SystemUI: Fix max PIN length check in CredentialPinView
+		[-]   ContentService: Don't delay settings observers of system apps
+		[-]   SystemUI: screenrecorder: handle missing video editor app
+		[-]   SystemUI: run scroll capture tile handling on main thread
+		[-]   fix NFC tile state for secondary users
+		[-]   fix upstream fingerprint mode change bug
+		[-]   fix ANR details link not working in profiles and in secondary users
+		[-]   don't auto-remove always-on VPN when its service becomes unresolvable
+		[-]   FusedLocation: don't attempt to flush inactive providers
+		[-]   FusedLocation: remove racy and redundant lazy init in Service.onBind()
+		[-]   never remove location providers at runtime
+		[-]   UsbManagerInternalImpl: fix handling of enableUsbDataInternal() value
+		[-]   UsbOperationInternal: add missing mOperationComplete check
+		[-]   usagestats: fix quadratic removal of usage events
+		[-]   ShortcutService: save string extras longer than 65,535 bytes
+		[-]   ShortcutService: measure all fields when FLAG_KEY_FIELDS_ONLY is set
+		[-]   preserve external service metadata during application info updates
+		[-]   fix ApplicationInfo flag initialization being skipped in some cases
+		[-]   bugfix: lite APK parser didn't parse targetSdkVersion in some cases
+		[-]   services: Keep launcher and recents out of bubble mode
+		[-]   SystemUI: shade perf improvements
+		[-]   SystemUI: Blur the power menu and match its sub-menus
+		[-]   DevicePolicyManagerService: Fix logoutUser() never succeeding
+		[-]   SystemUI: Guard UDFPS dim layer removal
+		[-]   KeyguardViewMediator: Skip animation frames on a released leash
+		[-]   SystemUI: Restore notification visibility after dozing transition
+		[-]   SystemUI: fix inverted back gesture dynamic threshold range
+		[-]   SystemUI: don't animate keyguard occlusion while the device is waking
+		[-]   End sessions when a display is removed
+		[-]   Fixed the issue where the panel wouldn't collapse after clear all.
+		[-]   hwui: Preserve in-memory shader cache on reload to prevent cache loss
+		[-]   Fix system_server crash in Task.updateSurfaceSize due to released SurfaceControl
+		[-]   NetworkPolicyManagerService: Check EXTRA_REPLACING to see if uid is fully removed
+		[-]   MountService: ensure VolumeRecord with UUID exists before modifying
+		[-]   Fix MtpDatabase multithreading NullPointerException
+		[-]   SettingsLib: Handle device settings providers rejecting the caller
+		[-]   services: Guard null task in launch-next-to-bubble policy
+		[-]   am: Skip zram writeback for processes gone since their compaction
+		[-]   fix restored file mtime being set in seconds instead of milliseconds
+		[-]   SettingsProvider: Check JobScheduler availability before fetching its wrapper
+		[-]   SystemUI: Skip notification state errors when the state is unchanged
+		[-]   SystemUI: Skip stale showKeyguard requests from GONE
+		[-]   UserManager: Avoid reading debug emulation property on user builds
+		[-]   JobScheduler: Stop treating active UIDs in NEVER as an invariant failure
+		[-]   TimeZoneDetector: Resolve KeyguardManager when evaluating changes
+		[-]   DisplayManager: Avoid looking up UserManager for the system user
+		[-]   voiceinteraction: fix assistant gesture reset without gms/overlays
+		[-]   SystemUI: fix NPE in RemoteSelectionToolbar on cached reshow
+		[-]   LocaleConfig: Skip locale config lookup when resources are foreign
+		[-]   SystemUI: QSTileImpl: guard against null long click Intent
+		[-]   UdfpsController: fix crash when removing already-detached overlay view
+		[-]   ProcessList: fix isolated UID allocation for app zygotes
+		[-]   Fix crash when long pressing navbar home
+		[-]   services: Stop logging blocked runtime app-op setUidMode calls
+		[-]   SystemUI: fix external display mirroring in secondary users
+		[-]   GeocodeProviderBase: fix RemoteException handling in SingleUseCallback
+		[-]   SystemUI: fix MediaProjection cast crash
+		[-]   SystemUI: Fix NotificationMenuRow crash on theme switch
+		[-]   SmsManager: handle SecurityException in getSmsOtpAppOpPackages
+		[-]   SystemUI: Stop log spam for no-op magnetic row state changes
+		[-]   SystemUI: Handle missing telephony service in DeviceBasedSatelliteRepository
+		[-]   services: Avoid eager SensorManager init in device state provider
+		[-]   TelephonyRegistry: Harden carrier roaming NTN notifications
+		[-]   VibratorInfo: Don't log error when frequency profile is absent
+		[-]   add workaround for system_server startUserInBackgroundTemporarily crash
+		[-]   add workaround for WindowContext.finalize() system_server crash
+		[-]   add workaround for UsageStatsDatabase OOM system_server crash
+		[-]   SettingsLib: fix RestrictedPreference not updating properly
+		[-]   fix upstream RecoverySystem.verifyPackage vulnerability
+		[-]   fix feature check in DPMS.getPasswordMinimumMetricsUnchecked()
+		[-]   DropBoxManager: fix TreeSet API contract violations
+		[-]   fix rate limiting for non-app tombstones
+		[-]   add workaround for BiometricService.SettingObserver system_server crash
+		[-]   SystemUI: Introduce dual shade
+		[-]   Run the tap-again callback of the shade on the main thread
+		[-]   Show the keyguard again when a swipe to unlock is cancelled early
+		[-]   Fix caller identity in window private flag checks
+		[-]   SystemUI: Keep bottom brightness slider when QS media sits in a row
+		[-]   SystemUI: Stop quick QS expansion from overriding notification alpha
+		[-]   SystemUI: Satellite: Log unsupported satellite without a stack trace
+		[-]   services: logcat: Follow Matlog's move to com.crdroid.logcat
+		[-]   SystemUI: Clipboard: Allow smart action chips to launch their activity
+		[-]   FingerprintProvider: Stop calling setIgnoreDisplayTouches on unsupported HALs
+		[-]   UriGrantsManagerService: Avoid Bundle cast warning when reading EXTRA_STREAM
+		[-]   StorageManagerService: Fix NPE computing mount mode before services are ready
+		[-]   ActivityCallerState: Avoid Bundle cast warning when reading EXTRA_STREAM
+		[-]   SystemUI: Use OmniJawsClient library
+		[-]   SystemUI: QS: Fix edit mode crash on non-vector tile icons
+		[-]   SystemUI: Squish ongoing activity chips after refining
+		[-]   SettingsLib: SliderPreference: Handle min equal to max
+		[-]   biometrics: Handle HIDL fingerprint HAL death on scheduler handler
+		[-]   PhoneWindowManager: Play quick tap haptic feedback
+		[-]   PhoneWindowManager: Handle quick tap key action
+		[-]   PhoneWindowManager: Add open app key action
+		[-]   PhoneWindowManager: Add power menu, contextual search and silence call key actions
+		[-]   ContextualSearch: Allow in-process callers from system_server
+		[-]   GameSpace: Preserve three-finger actions with runtime suppression state
+		[-]   SystemUI: Update long click intent for the locale tile
+		[-]   Abandon STOPPING process for starting user
+		[-]   SystemUI: screenshot: Fix stale UI after partial screenshot
+		[-]   display: Don't update flicker refresh rate votes while display is off
+		[-]   Skip TelephonyManager call without telephony
+		[-]   fixd for IOException when call loadStateFromFilesystem function
+		[-]   Fix NumberPicker onValueChanged triggered multiple times.
+		[-]   Fix ConcurrentModificationException in FreeformTaskTransitionHandler
+		[-]   Apply windowing mode to the activity moved out of an emptied PiP task
+		[-]   Give returning options to the same-process activity below
+		[-]   SystemUI: Show UDFPS dim layer during more doze states
+		[-]   SystemUI: Remove redundant fling for status bar brightness control
+		[-]   SystemUI: Fix statusbar brightness control gesture conflicts
+		[-]   ThreeFingersSwipe: Use gesture monitor and pilferPointers instead of per-event IPC
+		[-]   PhoneWindowManager: Fix deadlock when toggling three fingers swipe / ANBI
+		[-]   core: res: Pin private material colors to Pixel resource IDs
+		[-]   fwb: Updated Russian translation
+		[-]   base: Add priv-app permissions allowing Settings update emoji/fonts
+		[-]   SystemUI: Limit wake-and-unlock doze finish to pulse done and add tests
+		[-]   SystemUI: Keep the display on when a biometric unlock ends a pulse
+		[-]   androidfw: Let app packages shadow the reserved LineageSDK package ID
+		[-]   UiModeManagerService: Gate battery saver dark theme on a setting
+		[-]   WindowManager/Shell: fix bubbles-user-model error
+		[-]   BubbleTransitions: Fix NPE
+		[-]   SystemUI: fix an upstream use-after-free bug in PipTouchHandler
+		[-]   wm: ActivityTaskSupervisor: don't start a detached activity in realStart
+		[-]   SystemUI: Fix leak in setNotificationPanelHeaderBackground
+		[-]   SystemUI: Shade color style improvements
+		[-]   graphics: handle hardware bitmaps in createScaledAshmemBitmap
+		[-]   SystemUI: Implement reverse-engineered mobile data confirmation dialog
+		[-]   SystemUI: Allow devices to disable Smart Pixels on UDFPS
+		[-]   Utils: Add function to restart app and toggle overlay
+		[-]   Keyguard: hide the weather-clock at-a-glance while notifications are present
+		[-]   custom_rom_hide: Hide ROM packages on core UIDs from unprivileged apps
+		[-]   custom_rom_hide: Adding apps filter hooks
+		[-]   SystemUI: Defer biometric prompt dim layer until finger down
+		[-]   SystemUI: Fix UDFPS dim layer opacity and animation cleanup
+		[-]   SystemUI: Fade lockscreen blur regions with the views that carry them
+		[-]   SystemUI: Fix the layout listener width check for UDFPS icon
+		[-]   SystemUI: Fix tunable leak in DeviceEntryIconView
+		[-]   SystemUI: Fix tunable leak for UDFPS custom icon
+		[-]   SharedConnectivityService: Prevent NPE on SharedConnectivityService on GMS builds
+		[-]   SharedConnectivityManager: Don't crash on service registerCallback failure
+		[-]   fixup! SystemUI: Add auto brightness toggle in brightness slider in new compose QS
+		[-]   SystemUI: show location indicator for OP_COARSE_LOCATION
+		[-]   StorageManagerService: pre-create Android/media app dirs
+		[-]   SystemUI: Improve battery info polling logic
+		[-]   Add config overlay for battery info update
+		[-]   Update battery info every second when device is charging
+		[-]   Ask pin for shutdown/reboot on secure lockscreen
+		[-]   PowerMenu: Hide emergency affordance if not selected
+		[-]   SystemUI: media: Fix memory leak in media control panel
+		[-]   animation: fix incorrect glyph index in TextInterpolator run check
+		[-]   SystemUI: Use md3 font for keyguard elements
+		[-]   WallpaperManagerService: Fix boot delay when wallpaper colors are cached
+		[-]   SystemUI: Follow shortcutsAlpha for deviceEntryBackgroundViewAlpha when LOCKSCREEN -> PRIMARY_BOUNCER
+		[-]   SystemUI: Clone deviceEntryBackgroundViewAlpha for ALTERNATE_BOUNCER -> GONE
+		[-]   SystemUI: Clone deviceEntryBackgroundViewAlpha for PRIMARY_BOUNCER -> GONE
+		[-]   SystemUI: Make deviceEntryBackgroundView follow keyguardAlpha for LOCKSCREEN->GLANCEABLE_HUB transitions
+		[-]   SystemUI: Pass a deviceEntryBackgroundViewAlpha from lockscreenToGone
+		[-]   WallpaperManagerService: Recover missing static wallpaper colors
+		[-]   SystemUI: Add missing check for lens button in screenshot actions
+		[-]   crdroid: Apply DeviceConfig defaults before consumers start
+		[-]   ActionChain: Do not call collectExistenceChange if transition is null
+		[-]   core: AHardwareBuffer fixes for oplus camera
+		[-]   WindowWakeUpPolicy: Don't wake from lid when LID_BEHAVIOR is disabled
+		[-]   core: Harden DeadSystem paths for optional services
+		[-]   DropBox: skip spurious system_server_crash entries
+		[-]   core: Avoid DeadSystemException recursion when dropbox is unavailable
+		[-]   hwui: Bumping hwui shader cache for fewer fling stalls
+		[-]   Fix NavBar haptic feedback after Bluetooth device disconnect
+		[-]   Add Fix Bluetooth status display issue after power cycle
+		[-]   services: Add jit zygote priority thread params
+		[-]   services Add jit warmup threshold params
+		[-]   core: Fix dispatch detach window race
+		[-]   SystemUI: fixing keyguard locked rotation
+		[-]   Remove unconditional log in add()
+		[-]   pm: clear tracked changed states in PackageStateMutator
+		[-]   haptics: Allow to set predefined feedback for texture tick effect
+		[-]   services: Skipping atom stats pulling on none eng builds
+		[-]   services: Optimizing window rounded corners updates
+		[-]   services: Optimizing letterbox updates
+		[-]   services: Fixing letter box regression
+		[-]   services: Fixing window exit animation concurrency bug
+		[-]   services: Fixing high-res wallpaper performance issue
+		[-]   SystemUI: Caching tile viewmodels across qs fling
+		[-]   SystemUI: Deferring trimmemory on shade collapse
+		[-]   services: Reducing hinge angle sensor polling from 1000hz to normal
+		[-]   SystemUI: Debouncing wallpaper color extraction on shade dim
+		[-]   SystemUI: charging: harden charging ripple cleanup against stale callbacks [1/2]
+		[-]   SystemUI: Fix bluetooth battery level icon in status bar
+		[-]   Fix NPE in JobServiceContext.handleOpTimeoutLocked()
+		[-]   Fix memory leak in car service
+		[-]   MediaRouterService: fix A2DP incorrectly suppressed on USB disconnect
+		[-]   Fix media duration calculation for HTTP streams larger than 2GB
+		[-]   use shared bitmaps in MediaMetadata to avoid Binder failures
+		[-]   SystemUI: Prevent indicator text cutting off in biometric prompt
+		[-]   SystemUI: UdfpsHelper: Check if view is attached before updating layout
+		[-]   services: Add log dump for Reality Display engine
+		[-]   services: Refactor Reality Display engine
+		[-]   services: Introduce Reality Display engine [1/2]
+		[-]   SystemUI: Add blur QS tile
+		[-]   SystemUI: Disable tile squishiness animation during QS expansion
+		[-]   SystemUI: Add volume slider and ringer mode in QS panel
+		[-]   SystemUI: Hide notifications when quickly expanding QS
+		[-]   core: hide clone targets from regular Open with
+		[-]   SystemUI: Fix slider haptic issue
+		[-]   base: Allow locking tasks to recents [1/2]
