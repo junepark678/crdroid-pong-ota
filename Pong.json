@@ -4,12 +4,12 @@
             "maintainer": "junepark678",
             "oem": "Nothing",
             "device": "Phone (2)",
-            "filename": "crDroidAndroid-17.0-20261223-2323-Pong-v13.2.zip",
-            "download": "https://github.com/junepark678/crdroid-pong-ota/releases/download/v13.2-20261223-2323/crDroidAndroid-17.0-20261223-2323-Pong-v13.2.zip",
-            "timestamp": 1798068189,
-            "md5": "2085b830acec66d2ca071c0af92efdae",
-            "sha256": "4089b8eaf00ec85eb92d98c25d7f97ad8f391720ee60edce0d3d65dfd00b76f0",
-            "size": 2042597866,
+            "filename": "crDroidAndroid-17.0-20261225-1801-Pong-v13.2.zip",
+            "download": "https://github.com/junepark678/crdroid-pong-ota/releases/download/v13.2-20261225-1801/crDroidAndroid-17.0-20261225-1801-Pong-v13.2.zip",
+            "timestamp": 1798221660,
+            "md5": "ce9f4b1aeaee6649d7fef118f540f3f1",
+            "sha256": "047bea7cd18ebec25a9553f0582e6d879cfce567aacad136d3dbc2d092cd395f",
+            "size": 2041916890,
             "version": "13.2",
             "os_patch_level": "2026-12-01",
             "os_sdk_level": 37,
@@ -26,14 +26,14 @@
             "common-dt": "",
             "kernel": "https://github.com/Pong-Development/kernel_nothing_sm8475",
             "incremental": {
-                "source_tag": "v13.2-20261220-1219",
+                "source_tag": "v13.2-20261223-2323",
                 "pre_device": "Pong",
                 "pre_build": "Nothing/Pong/Pong:12/SKQ1.250415.001/2604141749:user/release-keys",
-                "pre_build_incremental": "1797769193",
-                "filename": "crDroidAndroid-17.0-20261223-2323-Pong-v13.2-from-v13.2-20261220-1219.zip",
-                "size": 77427911,
-                "sha256": "4eccff1bf9917f09e94f62c0eb380b911ff4646f76b45aca00633a11de4817de",
-                "download": "https://github.com/junepark678/crdroid-pong-ota/releases/download/v13.2-20261223-2323/crDroidAndroid-17.0-20261223-2323-Pong-v13.2-from-v13.2-20261220-1219.zip"
+                "pre_build_incremental": "1798068189",
+                "filename": "crDroidAndroid-17.0-20261225-1801-Pong-v13.2-from-v13.2-20261223-2323.zip",
+                "size": 74142031,
+                "sha256": "d466033c2f905a025c800c4d336e53c517321fd84d29eda5d6624c6d2b54ed27",
+                "download": "https://github.com/junepark678/crdroid-pong-ota/releases/download/v13.2-20261225-1801/crDroidAndroid-17.0-20261225-1801-Pong-v13.2-from-v13.2-20261223-2323.zip"
             }
         }
     ]
