@@ -1,4 +1,4 @@
-crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-25 18:01 UTC
+crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-26 21:01 UTC
 Android 17.0 (CP2A.260605.016), security patch 2026-12-01
 Vanadium WebView 159.0.8154.112.0 (source: https://github.com/GrapheneOS/Vanadium/tree/159.0.8154.112.0, Chromium 159.0.8154.112)
 GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
@@ -6,81 +6,12 @@ GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
 
 changed projects : 
 
-	bionic changed from f7eda80c07aacd852d9936c09c49db3a1c67a265 to 03650001837e3d5b5de2bdb4f1ae095282b062e6
-		[+]   custom_rom_hide: Fix open() pathname access and mount flags
-		[+]   bionic: Fix hosts cache lookups and bounds
+	device/nothing/Pong changed from f066edae8dc010bcdf2fe1d5fa48e8870a207386 to d5b1a56f64f8834ffbc1182efe185a997ac50dfa
+		[+]   Pong: Add Sync, a Syncthing client
+		[+]   Pong: Add Digital wellbeing
 
-	bootable/recovery changed from 459419209833e8d20318f755aebfd61e75a10546 to d00f5f7eb26f3166aec700bf92a81296fd4cd94f
-		[-]   Merge 'lineage-24.0' into 17.0
-		[-]   Merge 'lineage-24.0' into 17.0
-		[-]   recovery: Allow reading pstore logs
-		[-]   recovery: Allow user fomatting with f2fs if supported
-		[-]   recovery: Modernize menu with Material 3 segmented cards
-		[-]   recovery: Match back arrow hitbox to its drawn position
-		[-]   recovery: Do not format /cache and /metadata with data_fstype
-		[-]   recovery: Fix potential integer overflow when passing payload offset
-		[-]   recovery_ui: Coalesce progress bar redraws
-		[-]   minui: Stop compositing directly into the framebuffer
-		[-]   allowing spl downgrade by default
-		[-]   recovery: Add support for AIDL bootcontrol HAL in slot switch option
-		[-]   recovery: Do not print switch slot info without actually switching a slot
-		[-]   recovery: rewrite slot switch logic using bootcontrol APIs
-		[-]   recovery: add support for changing slots
-		[-]   recovery: Show crdroid display version in recovery
-		[-]   install: Do not check ro.build.tags on user builds
-		[-]   install: Keep all spaces in "ui_print"
-		[-]   recovery: Always consider builds to be debuggable
-		[-]   recovery: Skip verifying packages altogether
-		[-]   Revert "recovery: New install/progress animation"
-		[-]   recovery: rebrand to crDroid
-		[-]   recovery: Make recovery usable on user builds
-		[-]   recovery: allow formatting & mounting system on user builds
-		[+]   recovery: Allow reading pstore logs
-		[+]   recovery: Allow user fomatting with f2fs if supported
-		[+]   recovery: Modernize menu with Material 3 segmented cards
-		[+]   recovery: Match back arrow hitbox to its drawn position
-		[+]   recovery: Do not format /cache and /metadata with data_fstype
-		[+]   recovery: Fix potential integer overflow when passing payload offset
-		[+]   recovery_ui: Coalesce progress bar redraws
-		[+]   minui: Stop compositing directly into the framebuffer
-		[+]   allowing spl downgrade by default
-		[+]   recovery: Add support for AIDL bootcontrol HAL in slot switch option
-		[+]   recovery: Do not print switch slot info without actually switching a slot
-		[+]   recovery: rewrite slot switch logic using bootcontrol APIs
-		[+]   recovery: add support for changing slots
-		[+]   recovery: Show crdroid display version in recovery
-		[+]   install: Do not check ro.build.tags on user builds
-		[+]   install: Keep all spaces in "ui_print"
-		[+]   recovery: Always consider builds to be debuggable
-		[+]   recovery: Skip verifying packages altogether
-		[+]   Revert "recovery: New install/progress animation"
-		[+]   recovery: rebrand to crDroid
-		[+]   recovery: Make recovery usable on user builds
-		[+]   recovery: allow formatting & mounting system on user builds
-
-	build/soong changed from a30ba97c8a46501e96e88e2943854507cf17de51 to cf0680ac71beca69d626f1e197ee419b1abbc461
-		[-]   Merge 'lineage-24.0' into 17.0
-		[-]   fsgen: Don't glob for Make-built dtbo images
-		[-]   Merge 'lineage-24.0' into 17.0
-		[-]   java: Run local r8 in highmem_pool
-
-	device/lineage/atv changed from 2384b0a24b682987af3890726a34871c1424f383 to 01ee5bcfeaff9ce3d9c562fc025caa892b13034f
-		[+]   RemoteButtons: Make BT pairing prompt conditional
-
-	frameworks/av changed from f621586d5abe4619e81675f394a039436a6d43a0 to 99af06f1d165bcafe24b4f24de9c72abe0a06c25
-		[+]   ICameraClient: Do not log every preview frame
-		[+]   CameraService: Do not crash when vendor camera provider is missing
-		[+]   CameraService: Guard current package name with a lock
-		[+]   CameraService: Keep tracking all cameras of privileged clients
-		[+]   Camera: Zero-initialize face metadata
-		[+]   Merge pull request #58 from FroggerLabs/frogger-camera-video
-		[+]   Revert "updatePolicyState after updating all EffectHandle state."
-		[+]   Revert "audioflinger: Do not allow Dirac effect to be suspended"
-		[+]   libstagefright: Clean up AC4 table setup
-		[+]   Effects: Match ViperFx and SW dolby by implementation UUID
-		[+]   camera: Allow leaving the package name out of video sessions
-
-	frameworks/base changed from cbee4f05c753f791f60892b007afe8f38c7210db to fab73221780cc7feea253c45c9e3cf4e56c87b38
+	frameworks/base changed from fab73221780cc7feea253c45c9e3cf4e56c87b38 to 327a8303f0cca00fb64144cc6a2ce32b6f4b826f
+		[-]   Modes: turn on while charging, and control volumes, Night Light and Glyph
 		[-]   GentleUpdateHelper: don't re-check unresolved install constraints in a tight loop
 		[-]   SystemUI: cycle Smart Pixels and keep optical UDFPS illumination above the filter
 		[-]   SystemUI: SmartPixel: keep the UDFPS sensor area clear
@@ -180,168 +111,28 @@ changed projects :
 		[+]   SystemUI: apply "Add users from lock screen" setting to guest users
 		[+]   prevent recycling user IDs
 		[+]   set max number of running users based on total memory size
-		[+]   BatteryStatsViewer: Look up apps in their own user
-		[+]   BluetoothControllerImpl: Do not query battery levels under lock
-		[+]   core: Do not crash on out of range pooled strings
-		[+]   View: Reset scrollbar state when cancelling its fade on detach
-		[+]   BootReceiver: Lock all accesses to the shared timestamps
-		[+]   LayoutInflater: Do not bypass the class filter
-		[+]   Revert "LayoutInflater: Fallback to reflection when view tryCreateViewDirect fails"
-		[+]   KeyguardSliceProvider: Log creation failure
-		[+]   InternetDialog: Do not crash when closing after failed registration
-		[+]   StringBlock: Keep the cache on out of range lookups
-		[+]   StringBlock: Avoid NPE for out of range strings
-		[+]   AbsListView: Do not let the pressed state reset cancel scrolling
-		[+]   Camera: Keep 60fps preview in high speed sessions
-		[+]   CameraCaptureSessionImpl: Only skip unconfigure for listed apps
-		[+]   Revert "Camera: Prevent crash with prebuilt camera metadata"
-		[+]   Revert "Camera: Prevent crash when unable to find tag"
-		[+]   PhoneStatusBarPolicy: Query NFC state off the main thread
-		[+]   KeyguardIndication: Cancel running animation before showing text
-		[+]   NightDisplay: Don't let blue go negative at low temperatures
-		[+]   SystemServer: Only enable fd leak tracker on eng
-		[+]   JobScheduler: Only remove jobs when the package is really gone
-		[+]   hwui: Fix RuntimeColorFilter native memory leaks
-		[+]   DisplayUtils: Complete power button position scaling
-		[+]   base: Add rounded corners to RTL activity open/close animation
-		[+]   EmergencyNumberUtils: Keep gesture enabled by default
-		[+]   UsageProgressBarPreference: Animate only on progress change
-		[+]   ClockRegistry: Keep logging invalid clock settings
-		[+]   NetworkPolicyManagerService: Apply per-app network policy to PCC UIDs
-		[+]   UriGrantsManagerService: Limit PCC access to host app's providers
-		[+]   NetworkPolicyManagerService: Keep PCC restricted mode state in sync
-		[+]   UriGrantsManagerService: Allow PCC UIDs to access host app's providers
-		[+]   NetworkPolicyManagerService: Include PCC UIDs in restricted mode allowlist
-		[+]   UiModeManagerService: Map PCC UIDs to host app UID in doesPackageHaveCallingUid
-		[+]   SystemUI: Allow AMBIENT_INDICATION permission in Private Compute Core
-		[+]   ThemeUtils: Hold the application context
-		[+]   UpdatableFontDirTest: Use FontController for family checks
-		[+]   FontController: Fix weights of semi-bold and gsf-* families
-		[+]   Typeface: Restore sans-serif before applying another font
-		[+]   FontController: Reduce typeface lookup overhead
-		[+]   SystemUI: TunerServiceImpl: Fix user reset and tunable races
-		[+]   DisplayPolicy: Refresh forced navbar state on user switch
-		[+]   pm: Don't rename Gboard to the AOSP keyboard package
+		[+]   Merge pull request #1404 from raebaexxx/crdroid_a17
+		[+]   Merge pull request #1405 from Gavin-Guiii/rkp-boot-delay
+		[+]   trickystore: Skip early TEE boot hash probe on RKP-only devices
+		[+]   UpdatableFontDir: Keep custom font over updated families
+		[+]   MusicRecognition: Handle missing recognition service
+		[+]   DisplayPolicy: Unregister the gaming gesture lock observer on release
+		[+]   SystemUI: Fix crash when stopping a mixed screen recording
+		[+]   base: Show a swipe up hint for face unlock on the lockscreen
+		[+]   base: Swipe up on keyguard to use Face Unlock [1/3]
 
-	frameworks/native changed from ca1c111db4636571ce645e21aa856a4cb5bdfcad to 05832b9b8cd6e66d40c1dcb8d7d4c7743d64e765
-		[-]   exempt system processes from OTHER_SENSORS permission enforcement
-		[-]   make a callback on OTHER_SENSORS permission denials
-		[-]   protect step sensors with OTHER_SENSORS permission for targetSdk<29 apps
-		[-]   require OTHER_SENSORS permission for sensors
-		[+]   exempt system processes from OTHER_SENSORS permission enforcement
-		[+]   make a callback on OTHER_SENSORS permission denials
-		[+]   protect step sensors with OTHER_SENSORS permission for targetSdk<29 apps
-		[+]   require OTHER_SENSORS permission for sensors
-		[+]   renderengine: Dither blur when drawing to the destination
-		[+]   nativedisplay: Fix trailing whitespace
-		[+]   SurfaceFlinger: Clean up backpressure propagation toggle
-		[+]   SurfaceFlinger: Report actual HWC layer batching support
-		[+]   gpuservice: Check BPF map key and value sizes
-		[+]   renderengine: Fix Liquid Glass input feedback and rim clamp
-		[+]   Revert "Increase BINDER_VM_SIZE from 1MB to 4MB"
-		[+]   Revert "increasing max frame buffer for capable targets"
-
-	hardware/qcom-caf/sm8450-6.6/data-ipa-cfg-mgr changed from eab39efbc08eb034b20bfa2a0e8dd598b220c1d0 to 5052feec2d48f56a8be2bbc7ca929346317c5682
-		[+]   ipacm: compilation fix for AIDL
-
-	hardware/qcom-caf/sm8550/data-ipa-cfg-mgr changed from a37a4556aceab0da28a60e21fd1b887fe83347c7 to 7ef346f2c8f0e19765f5561bfd75e1f83dc7f497
-		[+]   ipacm: compilation fix for AIDL
-
-	hardware/qcom-caf/sm8650/data-ipa-cfg-mgr changed from 0b5c34253eb7786e84ba5f99b7c53c0f0331b839 to 4d9e992d69e7d306caaf2f10420dc41d3463be97
-		[+]   ipacm: compilation fix for AIDL
-
-	hardware/qcom-caf/sm8750/data-ipa-cfg-mgr changed from 13e989ed7d0dec9c31730b7a773ac7f6f125db5a to 73cdd4c492f4305c24b4e4689eb330773a7bdf15
-		[+]   ipacm: compilation fix for AIDL
-
-	lineage-sdk changed from 5cb8560098b17074ca7f4e7236ec7b3025115bdd to a33161049ab435a41421ea7043ed78f5f969a81c
-		[+]   ActionUtils: Fix indentation
-		[+]   LineagePreferenceLib: Respect XML visibility and missing defaults
-		[+]   ChargingControl: Fix provider reset and unplugged notification
-		[+]   LiveDisplay: Stop color animations when the HAL rejects them
-		[+]   LineageHardwareManager: Don't block on a dead HAL
-
-	lineage/scripts changed from 82d77d2faea10747dc6b3ea288f18129dc7eba67 to 573584b0ad8d915251c836873996bfccf51acd9a
-		[+]   device-deps-regenerator: Ignore handheld
-
-	packages/apps/DeskClock changed from f2a918d77ff90be2c18c4dfed8c09ab1b12781fb to 3a20d5dc99bf6665ba7c528e5edebca7af11692a
-		[+]   DeskClock: Add skipping and pausing repeating alarms
-
-	packages/apps/ParanoidGlyphPhone2 changed from e0576815a72a0049cf258170ac94cb1e72bae153 to af31d6d65b25535f105b3cf63fe9454fc7c9b960
-		[-]   ParanoidGlyphPhone2: Fix busy waits and wakelock leaks in animations
+	packages/apps/ParanoidGlyphPhone2 changed from af31d6d65b25535f105b3cf63fe9454fc7c9b960 to fd1c6c56c552bd36ef69976a8532f458662990de
+		[-]   ParanoidGlyphPhone2: Turn the Glyph off while a mode wants it
 		[-]   ParanoidGlyphPhone2: Be the system notification light
 		[-]   ParanoidGlyphPhone2: Add a Lights HAL that relays to the Glyph
-		[-]   FlipToGlyphService: Fix animation and ringer condition
-		[-]   BatterySaverService: Null guard onStartCommand intent
-		[-]   ServiceUtils: use getContext() in torch/progress/mic service methods to avoid NPE
 		[+]   ParanoidGlyphPhone2: Turn the Glyph off while a mode wants it
 		[+]   ParanoidGlyphPhone2: Be the system notification light
 		[+]   ParanoidGlyphPhone2: Add a Lights HAL that relays to the Glyph
-		[+]   ParanoidGlyph: Move preferences back to system
-		[+]   ParanoidGlyph: Polish M3E UI
-		[+]   ParanoidGlyph: Start call animation immediately on MODE_RINGTONE
-		[+]   ParanoidGlyph: Fix animation frame pacing drift
-		[+]   ParanoidGlyph: Add option to stop call animation when ringer is silenced
-		[+]   ParanoidGlyph: Redesign with M3E
-		[+]   ParanoidGlyph: Detect where to add settings shortcut at boot
-		[+]   PowershareService: Fix crashing issues (again)
-		[+]   Data: Wait for initial app scan before serving cache
-		[+]   EssentialRulesFragment: Show a help card when list is empty
-		[+]   AnimationSettingsFragment: Move channel name from title to main switch summary
-		[+]   AnimationSettingsFragment: Don't load main switch
-		[+]   NotificationChannelsFragment: Drop 2nd app title view
-		[+]   AnimationSettingsFragment: Update delete button handling - Don't show it on global notification instance - Add channel name to dialog for channel specific instance
-		[+]   AnimationSettingsFragment: Hide app summary when animation is disabled
-		[+]   AnimationSetingsFragment: Use configured notification channel count as summary when relevant
-		[+]   NotificationService: Make notification conditions a bit clearer
-		[+]   ParanoidGlyph: Initial channel-specific animation settings
-		[+]   InterfaceUtils: Add casted PreferenceGroup methods for getAllPreferences
-		[+]   ParanoidGlyph: Set a default value for app notifs main switch preference
-		[+]   EssentialRulesFragment: Don't hardcode category title
-		[+]   SubSettingsActivity: Use a string constant for fragment argument
-		[+]   Data: Add helper methods for notification channel data
-		[+]   SettingsManager: Add helper methods for our preference names
-		[+]   NotificationService: Fix fetching notification channel info
-		[+]   AnimationSettingsFragment: Use cache instead of PackageManager call for app label
-		[+]   Data: Add some app cache optimizations
-		[+]   Data: Check if app exists in cache during fillPackageInfo
-		[+]   Data: Mirror channel id comparison to removeChannel as well
-		[+]   Data: Use an updateChannel method that compares channel ids
-		[+]   NotificationService: Correct UserHandle comparison
-		[+]   Data: Try to get package info on getApplication() cache miss
-		[+]   ParanoidGlyph: Clean up some unused imports and methods
-		[+]   ParanoidGlyph: Fix delay between UI and essential rule modifications
-		[+]   ParanoidGlyph: Drop stale essential notification stuff
-		[+]   SettingsFragment: Guard essential notifications activity
-		[+]   Data: Correct notification channel data logic
-		[+]   ParanoidGlyph: Initial rule-based essential notification implementation
-		[+]   ParanoidGlyph: Move getAllPreferences to InterfaceUtils
-		[+]   BootCompletedReceiver: Init cache after device is unlocked
-		[+]   Data: Setup package change monitoring
-		[+]   GlyphAnimationPreference: Set 0 brightness when attached
-		[+]   SettingsFragment: Don't mutate hidden/unsupported preferences
-		[+]   SettingsFragment: Wire remaining app lists to cache
-		[+]   ParanoidGlyph: Sort ApplicationData by label by default
-		[+]   AnimationSettingsFragment: Wire app lists to new cache
-		[+]   Data: Add a method to fetch call apps from cache
-		[+]   NotificationService: Populate and mutate application data caches
-		[+]   ParanoidGlyph: Create a cache for application data
-		[+]   ParanoidGlyph: Move essential notifications to per-app screens
-		[+]   Merge pull request #2 from Edward-Projects/lineage-24.0
-		[+]   PowershareService: Delay path load to onStartCommand
-		[+]   ServiceUtils: Drop stale startCallReceiverService method
-		[+]   FlipToGlyphService: Fix animation and ringer condition
-		[+]   BatterySaverService: Null guard onStartCommand intent
-		[+]   ServiceUtils: Fix invalid context calls
-		[+]   ParanoidGlyph: Preview brightness while adjusting brightness levels
-		[+]   ParanoidGlyph: Add footer notes for custom CSV animations
-		[+]   SettingsFragment: Fix initial state of Flip To Glyph toggle
-		[+]   ParanoidGlyph: Fix missing pulse enabled condition
-		[+]   ParanoidGlyph: Filter normal boot completed broadcasts as well
-		[+]   TorchTileService: Guard against null context
-		[+]   CallReceiverService: Ensure context before checking settings in onBind
-		[+]   ParanoidGlyph: Move preferences to top level
+		[+]   ParanoidGlyph: Fix duplicate LazyColumn key crash in ChannelsScreen
 
-	packages/apps/Settings changed from d642ba0f13845222b2f84e039481031974a80c8b to 92344db0d03a067490cda1ad32de4133622f7f11
+	packages/apps/Settings changed from 92344db0d03a067490cda1ad32de4133622f7f11 to f100877a227e0c7d1da0bb0a50c78567fe46fc01
+		[-]   Modes: add settings for charging, volumes, Night Light and Glyph lights
+		[-]   Data Saver: add a switch to move connections to Wi-Fi
 		[-]   Sensors auto-grant toggle: use the platform default (off)
 		[-]   AppDataUsage: make "Allow network access" control the INTERNET permission
 		[-]   add a toggle for auto-grants of OTHER_SENSORS permission
@@ -362,6 +153,7 @@ changed projects :
 		[-]   Factor out common code for reading/writing UserManager restrictions
 		[-]   Remove "Add users from lock screen" setting
 		[-]   add a per-user setting for forwarding censored notifs
+		[+]   Apps: Show the screen time from the app with the wellbeing role
 		[+]   Modes: add settings for charging, volumes, Night Light and Glyph lights
 		[+]   Data Saver: add a switch to move connections to Wi-Fi
 		[+]   Sensors auto-grant toggle: use the platform default (off)
@@ -384,22 +176,18 @@ changed projects :
 		[+]   Factor out common code for reading/writing UserManager restrictions
 		[+]   Remove "Add users from lock screen" setting
 		[+]   add a per-user setting for forwarding censored notifs
-		[+]   Settings: Resolve font config strings in code
+		[+]   Settings: Swipe up on keyguard to use Face Unlock [2/3]
 
-	packages/apps/crDroidSettings changed from 15963efe9e124419b9be17461408ebc2648c2810 to 4fb8c81b789b8677338f5ad79904a0172cc68843
-		[+]   crDroidSettings: Swipe up on keyguard to use Face Unlock [3/3]
-		[+]   crDroidSettings: strings: update smart pixel warning
+	vendor/addons changed from 95974c6d3a54edf6ec0ecb200664bea7356bd599 to 66876255a06dfc66c8f210f1e869514c6c9056b1
+		[+]   addons: Rename preinstalled apps config placed file
+		[+]   addons: Rename google sysconfig placed file
+		[+]   addons: Allow ASI, AI Core and Glasses to associate with PCS
+		[+]   addons: Fix allow-association rules for Now Playing and Live Caption
+		[+]   addons: Configure default music recognition service
 
-	packages/modules/Connectivity changed from bbded534b74cc208818c0ab2a92027ff979f2f25 to 4c3b8ee63a0fdccbbdf6b8442b1550cdb861de15
-		[+]   ConnectivityService: optionally close sockets left on cellular after Wi-Fi
+	vendor/crDroidOTA changed from bf3a3d562e8e39e027cc6f48ccb05f0986176d97 to 239d95f7cdfdad79a78d825136ed7226118590aa
+		[+]   malbec, malbecc: new release (#1157)
+		[+]   aston/astonc/benz/salami/xigua/xueying: Update
+		[+]   rodin 12/25/26
+		[+]   alioth: update to crDroidAndroid-17.0-20261225-alioth-v13.2
 
-	system/core changed from 5247f33f4e9ebc8ce132ed170c6b9b9ba1cade59 to 0fdeb7fa0751da34ba766671bb653d99c282bc65
-		[-]   init: Report real vbmeta size
-		[-]   init: Update safety net props
-		[-]   init: Check before assuming property set is successful
-		[-]   Merge 'lineage-24.0' into 17.0
-		[-]   Revert "libprocessgroup: CgroupSetup should fail if a required controller fails to mount"
-		[-]   init: Remove sys property triggering custom rom detect
-		[-]   core: Lockscreen Charging (2/3)
-		[-]   init: Fixing abnormal vbmeta state
-		[-]   init: Add more properties for spoof
