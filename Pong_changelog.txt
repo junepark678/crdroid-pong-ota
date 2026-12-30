@@ -1,16 +1,116 @@
-crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-26 21:01 UTC
+crDroid 13.2 for Nothing Phone (2) (Pong) - built 2026-12-28 18:01 UTC
 Android 17.0 (CP2A.260605.016), security patch 2026-12-01
 Vanadium WebView 159.0.8154.112.0 (source: https://github.com/GrapheneOS/Vanadium/tree/159.0.8154.112.0, Chromium 159.0.8154.112)
 GrapheneOS App Store 37 (source: https://github.com/GrapheneOS/AppStore/tree/37)
 
 
+added projects : 
+
+	device/lineage/handheld at revision 89384a9632672975a7ea03dbcb9bc1f860039baf
+
 changed projects : 
 
-	device/nothing/Pong changed from f066edae8dc010bcdf2fe1d5fa48e8870a207386 to d5b1a56f64f8834ffbc1182efe185a997ac50dfa
+	android changed from 7ce5fb3db5b84e9af81c1f62696b02f0f74f45a3 to ab72818a7c912dd20451d3331070999014eec691
+		[+]   Merge 'lineage-24.0' into 17.0
+		[+]   manifest: Track device/lineage/handheld
+
+	device/lineage/atv changed from 01ee5bcfeaff9ce3d9c562fc025caa892b13034f to 9883a8f7fb971e919fb3c1104f068ff155ae4aa0
+		[+]   RemoteButtons: Run through ktfmt v0.65
+		[+]   atv: Fix end of files
+		[+]   atv: Introduce pre-commit & GitHub Actions for it
+		[+]   keylayout: Add RemoteB049 keys
+
+	device/nothing/Pong changed from d5b1a56f64f8834ffbc1182efe185a997ac50dfa to 7b025f88f52cf6ac0ad469ebc2949b38f5857900
+		[-]   Pong: Add Sync, a Syncthing client
+		[-]   Pong: Add Digital wellbeing
+		[-]   Pong: power: Cap the CPU and GPU in Battery Saver
+		[-]   Pong: power: Let the GPU sleep sooner and shorten the touch boost
+		[-]   Pong: rcs: Use imsdaemon's 1-based slot ids, and keep asking after NOT_SUPPORTED
+		[-]   Pong: qa: Trust a QA-only adb key on the emulator QA product
+		[-]   Pong: rcs: Bundle android.hidl.base-V1.0-java in the RCS ImsService
+		[-]   Pong: Give rcs/ and RcsProbe/ their own Soong namespaces; add the emulator QA product
+		[-]   Pong: Allowlist the privileged permissions of the RCS connector and LineageParts
+		[-]   Pong: Keep the RCS ImsService available, and show why it is not
+		[-]   Pong: Make the Glyph the notification light
+		[-]   Pong: Ship GrapheneOS Camera and PDF Viewer
+		[-]   Pong: Ship the RCS ImsService and declare single registration
+		[-]   Pong: Add the RCS stack sources
+		[-]   Pong: raise the maximum number of users to 32
+		[-]   Pong: Ship Vanadium WebView and the GrapheneOS App Store
+		[-]   Pong: Pin firmware to Pong_B4.1-261014-1615
+		[-]   Pong: Prepare AVB for a custom-key bootloader relock
+		[-]   Pong: Add RcsProbe
+		[-]   Pong: overlay: Leave the device RCS ImsService unset
+		[-]   Pong: point Updater at the personal OTA repo
+		[-]   Pong: drop the UdfpsAnimations pack
+		[-]   Pong: store vendor EROFS uncompressed
+		[-]   Pong: Enable crDroid face unlock and UDFPS customizations
+		[-]   Pong: Pin firmware to Pong_B4.1-260618-1026
+		[-]   Pong : added firmware
+		[-]   Pong: Setup firmware extraction
+		[-]   Pong: sepolicy: Fix Bluetooth crash on initialization
+		[-]   Pong: extract-files: Fix syntax error in libwfdservice fixup
+		[+]   Pong: Keep the Glyph lit only for priority conversations
+		[+]   Pong: Sync: Add a limit for mobile data
+		[+]   Pong: Sync: Never wake the phone on battery
+		[+]   Pong: Local AI A1.5 — listener
+		[+]   Pong: Local AI A1.3 — index
+		[+]   Pong: Local AI A0.1 — build
+		[+]   Pong: Local AI A0.1 — build-ndk
+		[+]   Pong: Local AI A1.4 — generation
+		[+]   Pong: Local AI A1.6 — ui
+		[+]   Pong: Local AI A1.2 — embeddings
+		[+]   Pong: Local AI A2.1 — harness
+		[+]   Pong: Local AI A1.1 — ocr
 		[+]   Pong: Add Sync, a Syncthing client
 		[+]   Pong: Add Digital wellbeing
+		[+]   Pong: power: Cap the CPU and GPU in Battery Saver
+		[+]   Pong: power: Let the GPU sleep sooner and shorten the touch boost
+		[+]   Pong: rcs: Use imsdaemon's 1-based slot ids, and keep asking after NOT_SUPPORTED
+		[+]   Pong: qa: Trust a QA-only adb key on the emulator QA product
+		[+]   Pong: rcs: Bundle android.hidl.base-V1.0-java in the RCS ImsService
+		[+]   Pong: Give rcs/ and RcsProbe/ their own Soong namespaces; add the emulator QA product
+		[+]   Pong: Allowlist the privileged permissions of the RCS connector and LineageParts
+		[+]   Pong: Keep the RCS ImsService available, and show why it is not
+		[+]   Pong: Make the Glyph the notification light
+		[+]   Pong: Ship GrapheneOS Camera and PDF Viewer
+		[+]   Pong: Ship the RCS ImsService and declare single registration
+		[+]   Pong: Add the RCS stack sources
+		[+]   Pong: raise the maximum number of users to 32
+		[+]   Pong: Ship Vanadium WebView and the GrapheneOS App Store
+		[+]   Pong: Pin firmware to Pong_B4.1-261014-1615
+		[+]   Pong: Prepare AVB for a custom-key bootloader relock
+		[+]   Pong: Add RcsProbe
+		[+]   Pong: overlay: Leave the device RCS ImsService unset
+		[+]   Pong: point Updater at the personal OTA repo
+		[+]   Pong: drop the UdfpsAnimations pack
+		[+]   Pong: store vendor EROFS uncompressed
+		[+]   Pong: Enable crDroid face unlock and UDFPS customizations
+		[+]   Pong: Pin firmware to Pong_B4.1-260618-1026
+		[+]   Pong : added firmware
+		[+]   Pong: Setup firmware extraction
+		[+]   Pong: sepolicy: Fix Bluetooth crash on initialization
+		[+]   Pong: extract-files: Fix syntax error in libwfdservice fixup
+		[+]   Pong: vibrator: Implement composition primitives
+		[+]   Pong: Move BLE connection limit to product.prop
+		[+]   Pong: Add touch HAL with high touch polling rate
+		[+]   Pong: sensors: Enable touch gestures only while their sensors are active
+		[+]   Pong: fingerprint: Reset FOD HBM on start
+		[+]   Pong: fingerprint: Scope FOD HBM to active touch events
+		[+]   Pong: fingerprint: Reset FOD HBM on authentication failure
+		[+]   Pong: Lower audioflinger standby to 300ms
+		[+]   Pong: BLE: Max GATT connections as a central are increased to 10
+		[+]   Pong: overlay: Use stock signal strength thresholds
+		[+]   Pong: init: Add capabilities to power_off_alarm exec
+		[+]   Pong: init: Add user to power_off_alarm exec
+		[+]   Pong: Enable remote key provisioning
+		[+]   Pong: Declare the correct version of KeyMint
+		[+]   Pong: Fix dynamic partitions group size
 
-	frameworks/base changed from fab73221780cc7feea253c45c9e3cf4e56c87b38 to 327a8303f0cca00fb64144cc6a2ce32b6f4b826f
+	device/qcom/sepolicy_vndr/sm8750 changed from 7b795876df6895b0792710829ec772613f8c83da to 5b469acac4a4a6487756bd67c6f1eb4f9ee2ed9d
+		[+]   sepolicy: Exempt the fingerprint HAL from the secure DSP neverallow
+
+	frameworks/base changed from 327a8303f0cca00fb64144cc6a2ce32b6f4b826f to aa7571114712206ad62c8fd704d17e3b6346a44c
 		[-]   Modes: turn on while charging, and control volumes, Night Light and Glyph
 		[-]   GentleUpdateHelper: don't re-check unresolved install constraints in a tight loop
 		[-]   SystemUI: cycle Smart Pixels and keep optical UDFPS illumination above the filter
@@ -61,6 +161,7 @@ changed projects :
 		[-]   SystemUI: apply "Add users from lock screen" setting to guest users
 		[-]   prevent recycling user IDs
 		[-]   set max number of running users based on total memory size
+		[+]   Notifications: Allow reserving the persistent LED for priority conversations
 		[+]   Modes: turn on while charging, and control volumes, Night Light and Glyph
 		[+]   GentleUpdateHelper: don't re-check unresolved install constraints in a tight loop
 		[+]   SystemUI: cycle Smart Pixels and keep optical UDFPS illumination above the filter
@@ -111,83 +212,194 @@ changed projects :
 		[+]   SystemUI: apply "Add users from lock screen" setting to guest users
 		[+]   prevent recycling user IDs
 		[+]   set max number of running users based on total memory size
-		[+]   Merge pull request #1404 from raebaexxx/crdroid_a17
-		[+]   Merge pull request #1405 from Gavin-Guiii/rkp-boot-delay
-		[+]   trickystore: Skip early TEE boot hash probe on RKP-only devices
-		[+]   UpdatableFontDir: Keep custom font over updated families
-		[+]   MusicRecognition: Handle missing recognition service
-		[+]   DisplayPolicy: Unregister the gaming gesture lock observer on release
-		[+]   SystemUI: Fix crash when stopping a mixed screen recording
-		[+]   base: Show a swipe up hint for face unlock on the lockscreen
-		[+]   base: Swipe up on keyguard to use Face Unlock [1/3]
+		[+]   SystemUI: DynamicBar: Lower the lockscreen chip below the fingerprint icon
+		[+]   SystemUI: DynamicBar: Keep the lockscreen chip clear of the fingerprint icon
+		[+]   SystemUI: Fix white signal icons in light shade header with dual SIM
+		[+]   PhoneWindowManager: Allow torch key action with screen off or locked
+		[+]   SystemUI: Separate Now Playing from media in Dynamic Bar
+		[+]   SystemUI: Limit Now Playing to songs from outside the device
+		[+]   SystemUI: DynamicBar: Polish the lockscreen charging chip
+		[+]   Merge pull request #1406 from Gavin-Guiii/dynamic-bar-charging-text
+		[+]   SystemUI: Always hide the prepared shade window on touch end
+		[+]   Merge pull request #1408 from FPSensor/17.0-shade-window-prelayout
+		[+]   Merge pull request #1407 from FPSensor/17.0-icon-style-cache
+		[+]   SystemUI: Lay out the shade window before the drag starts
+		[+]   SystemUI: Don't query the colored icons setting on every frame
+		[+]   SystemUI: Unify the charging info in Dynamic Bar and lock screen text
 
-	packages/apps/ParanoidGlyphPhone2 changed from af31d6d65b25535f105b3cf63fe9454fc7c9b960 to fd1c6c56c552bd36ef69976a8532f458662990de
+	frameworks/opt/telephony changed from 3c170487f491c285b0447d4f7ff38ba37624e714 to d9ba4806d3f478190ee2e1a3c183340f8dce964c
+		[+]   MultiSimSettingController: Save data SIM picked from Settings
+		[+]   SST: Don't reset shutdown state on radio unavailable during device shutdown
+		[+]   ServiceStateTracker: Fix false state changes with Force LTE_CA
+
+	hardware/lineage/compat changed from 43eb50ac968dc0df69bc8f70193979126bb107c9 to 20ab1de7a9f444aef3d2128d50b682fd6f2612f8
+		[-]   libwfdservice_shim: Link against libaudiobase
+		[+]   libwfdservice_shim: Link against libaudiobase
+		[+]   compat: Provide libbase-v34
+
+	hardware/qcom-caf/thermal changed from 9f51820672aae23a278e7298034564064118d33f to 7e127bcdf90fc62adbd70bc8b8472ece3b927b3c
+		[+]   thermal-hal: Relax skin limits on waipio
+
+	hardware/qcom/sm7250/gps changed from c0e0375f06c0335062f19e3d87cb84d3c27cbc57 to 334dcb0d165e20e24eccc5d42d2c8d4c19ea60c0
+		[+]   gps: Include <mutex> in battery_listener
+		[+]   gps: Define the QRTR recver shorthand out of line
+
+	hardware/qcom/sm8150/gps changed from c102ecaf661265a5bb4bab028c4dba8454016e1b to d79a0b538096a0870c39124e26878226eafce989
+		[+]   gps: Include <mutex> in battery_listener
+		[+]   gps: Define the QRTR recver shorthand out of line
+
+	lineage/scripts changed from 573584b0ad8d915251c836873996bfccf51acd9a to ea2b65528d36900b4d9b84c82deab40245084b2a
+		[+]   sepolicy-contexts: Use a single space for sysfs_wakeup formatting
+		[+]   sepolicy-contexts: Fix sorting of regex paths
+		[+]   pixel: dump-rro: Don't ignore music and translate default components
+		[+]   dev: rro: Sort resources by product too
+		[+]   pixel: dump-rro: Export top for parallel workers
+
+	packages/apps/AudioFX changed from 45ee08da9b2b486b711223c465ff291b9e8537fc to df26b1d90a93cb7537616a1c8bdfb60791f21861
+		[+]   AudioFX: Deleve stale translations
+
+	packages/apps/Canvas changed from a0c0583bfd22491c5c4bde7fdf516d135652b9ac to 73da91ffec732d8b97795fe0c23a0874c6efc08f
+		[+]   Canvas: Mark experimental API usage
+
+	packages/apps/Contacts changed from 117939bb307da6953448ee26d08f65a2526862c9 to 9c9f58edc058e0b0565c5281bd52a453d852c6b5
+		[+]   Contacts: Make Save a filled button in the contact editor
+		[+]   Contacts: Give the create button the Material 3 FAB shape
+		[+]   Contacts: Restyle expanded search as a Material 3 search bar
+
+	packages/apps/DeskClock changed from 3a20d5dc99bf6665ba7c528e5edebca7af11692a to 2bc799290d3b7a9679ce8d5d16ecc539b6c274d6
+		[-]   DeskClock: Add skipping and pausing repeating alarms
+		[+]   DeskClock: Add skipping and pausing repeating alarms
+		[+]   DeskClock: Delete stale translations
+
+	packages/apps/Dialer changed from eb0cc15c1b35149b4fad4a6344114796315ab1ae to d551a934a35d70a0da5ab641bd3480705c5aa25b
+		[+]   Dialer: Give keypad keys tonal containers
+		[+]   Dialer: Refresh bottom navigation for Material 3
+
+	packages/apps/DocumentsUI changed from 71b0028ef1ca7f61a87c57239a519d3233f0221d to 5504d0160f181caf9bdc843f7232921d14a92f33
+		[+]   DocumentsUI: Ignore repeated Save input in the picker
+		[+]   DocumentsUI: Adapt the picker save bar to the available width
+
+	packages/apps/Etar changed from 230b44e20c650e16312e680e68e5b2fd02822b64 to 992ecd92011e670e00996c0f77fb48295e1720ca
+		[+]   Etar: Size agenda prefetch from the last complete viewport
+		[+]   Etar: Decode month event rows on the loader thread
+		[+]   Etar: Load adjacent months before the visible weeks run out
+		[+]   Etar: Fetch agenda pages before reaching the last row
+		[+]   Etar: Draw day and week events as soon as the page is ready
+		[+]   Etar: Align weekday headings with the new month columns
+		[+]   Etar: Give month events larger labels and distinct calendar colors
+		[+]   Etar: Center the month grid and mark today with a filled circle
+		[+]   Etar: Simplify editor details into readable borderless rows
+		[+]   Etar: Show removable birthday notifications and a calendar color dot
+		[+]   Etar: Pick birthdays from one date row with an optional year
+		[+]   Etar: Put the draft title above compact Event and Birthday chips
+		[+]   Etar: Show how contact birthdays are managed from the birthday form
+		[+]   Etar: Refresh contact birthdays in a separate local calendar
+		[+]   Etar: Offer Event and Birthday in the new event editor
+		[+]   Etar: Validate birthday drafts and build a yearly all-day event
+		[+]   Etar: Lay out a Material birthday form with calendar and reminder choices
+		[+]   Etar: Model annual birthdays with an optional year
+		[+]   Etar: Keep event dates, times and reminder controls usable at large text sizes
+		[+]   Etar: Emphasize creating and saving an event
+		[+]   Etar: Give agenda headings and event details room to wrap
+		[+]   Etar: Load visible weeks without waiting for the controls animation
+		[+]   Etar: Make Go to date visible and open it on the selected day
+
+	packages/apps/Glimpse changed from 1dc530da57a70ee881a51ea54eeb9b0835cabb23 to 7a6400337cffe66c5ee77eace85cef71bc12c3e3
+		[+]   Glimpse: Label the viewer back button for screen readers
+		[+]   Glimpse: Consume a long press on Delete after showing confirmation
+		[+]   Glimpse: Keep photo actions readable and announce the current action
+		[+]   Glimpse: Let keyboard and accessibility users select grid items
+		[+]   Glimpse: Keep selected photos recognizable in the grid
+
+	packages/apps/Launcher3 changed from 4541f91233cec925b3493e499cac1c5c02116ae4 to 64e440eb80c90aeb56069f2b33f919309005db90
+		[+]   fixup! Launcher3: Host pulse visualizer in navigation bar
+
+	packages/apps/Messaging changed from bfff87b499cf1bdd97d21e0602e98bc064cf4a5e to 414413ebd339d8b4250e040403b45b9aaeb2cdf7
+		[+]   Messaging: Reuse the restored conversation list fragment
+		[+]   Messaging: Make Send and the message field stand out
+		[+]   Messaging: Use Material 3 color roles in the conversation list
+
+	packages/apps/OmniStyle changed from dc16dccebbde6f2d1c936b0b44923e5e859d0222 to 692276d232402099ab18e50c144ef11e322741ea
+		[+]   OmniStyle: Migrate to Material Expressive
+
+	packages/apps/ParanoidGlyphPhone2 changed from fd1c6c56c552bd36ef69976a8532f458662990de to ad1ae15d4fc26f8aaeacc96d0ec83fd4e54fef69
 		[-]   ParanoidGlyphPhone2: Turn the Glyph off while a mode wants it
 		[-]   ParanoidGlyphPhone2: Be the system notification light
 		[-]   ParanoidGlyphPhone2: Add a Lights HAL that relays to the Glyph
+		[-]   ParanoidGlyph: Fix duplicate LazyColumn key crash in ChannelsScreen
+		[-]   ParanoidGlyph: Move preferences back to system
+		[-]   ParanoidGlyph: Polish M3E UI
+		[+]   ParanoidGlyphPhone2: Explain when the notification light stays on
 		[+]   ParanoidGlyphPhone2: Turn the Glyph off while a mode wants it
 		[+]   ParanoidGlyphPhone2: Be the system notification light
 		[+]   ParanoidGlyphPhone2: Add a Lights HAL that relays to the Glyph
-		[+]   ParanoidGlyph: Fix duplicate LazyColumn key crash in ChannelsScreen
+		[+]   ParanoidGlyph: Move preferences back to system
+		[+]   ParanoidGlyph: Polish M3E UI
 
-	packages/apps/Settings changed from 92344db0d03a067490cda1ad32de4133622f7f11 to f100877a227e0c7d1da0bb0a50c78567fe46fc01
-		[-]   Modes: add settings for charging, volumes, Night Light and Glyph lights
-		[-]   Data Saver: add a switch to move connections to Wi-Fi
-		[-]   Sensors auto-grant toggle: use the platform default (off)
-		[-]   AppDataUsage: make "Allow network access" control the INTERNET permission
-		[-]   add a toggle for auto-grants of OTHER_SENSORS permission
-		[-]   Settings to toggle disallowing delayed storage locking on private profiles
-		[-]   Port UI for "Install available apps" to private profile
-		[-]   warn about private space hiding limitations
-		[-]   inherit user restrictions from full user to its Private space
-		[-]   ProfileSelectFragment: adjust 16 QPR3's canHaveProfile logic until profiles_for_all
-		[-]   ProfileSelectFragment: add clarifying comment about UserHandle#myUserId
-		[-]   Helper class for Install Available apps feature
-		[-]   tmp: Disable auto-locking of private profiles for secondary users
-		[-]   Update utility methods with some full users supporting some profile types
-		[-]   Set Private Space settings visible to secondary users now it's supported
-		[-]   Disable app copying preference when the user has DISALLOW_INSTALL_APPS restriction
-		[-]   UserManager settings for running in background
-		[-]   UserManager settings for apps installs and updates
-		[-]   UserManager enable "install available apps"
-		[-]   Factor out common code for reading/writing UserManager restrictions
-		[-]   Remove "Add users from lock screen" setting
-		[-]   add a per-user setting for forwarding censored notifs
-		[+]   Apps: Show the screen time from the app with the wellbeing role
-		[+]   Modes: add settings for charging, volumes, Night Light and Glyph lights
-		[+]   Data Saver: add a switch to move connections to Wi-Fi
-		[+]   Sensors auto-grant toggle: use the platform default (off)
-		[+]   AppDataUsage: make "Allow network access" control the INTERNET permission
-		[+]   add a toggle for auto-grants of OTHER_SENSORS permission
-		[+]   Settings to toggle disallowing delayed storage locking on private profiles
-		[+]   Port UI for "Install available apps" to private profile
-		[+]   warn about private space hiding limitations
-		[+]   inherit user restrictions from full user to its Private space
-		[+]   ProfileSelectFragment: adjust 16 QPR3's canHaveProfile logic until profiles_for_all
-		[+]   ProfileSelectFragment: add clarifying comment about UserHandle#myUserId
-		[+]   Helper class for Install Available apps feature
-		[+]   tmp: Disable auto-locking of private profiles for secondary users
-		[+]   Update utility methods with some full users supporting some profile types
-		[+]   Set Private Space settings visible to secondary users now it's supported
-		[+]   Disable app copying preference when the user has DISALLOW_INSTALL_APPS restriction
-		[+]   UserManager settings for running in background
-		[+]   UserManager settings for apps installs and updates
-		[+]   UserManager enable "install available apps"
-		[+]   Factor out common code for reading/writing UserManager restrictions
-		[+]   Remove "Add users from lock screen" setting
-		[+]   add a per-user setting for forwarding censored notifs
-		[+]   Settings: Swipe up on keyguard to use Face Unlock [2/3]
+	packages/apps/ThemeStore changed from 49b9b73fcf967262d2b337487a17cef8262bb075 to 326281445c91472290a3e35e992c484a5a17f78e
+		[+]   ThemeStore: Show downloaded styles without a connection
 
-	vendor/addons changed from 95974c6d3a54edf6ec0ecb200664bea7356bd599 to 66876255a06dfc66c8f210f1e869514c6c9056b1
-		[+]   addons: Rename preinstalled apps config placed file
-		[+]   addons: Rename google sysconfig placed file
-		[+]   addons: Allow ASI, AI Core and Glasses to associate with PCS
-		[+]   addons: Fix allow-association rules for Now Playing and Live Caption
-		[+]   addons: Configure default music recognition service
+	packages/apps/crDroidSettings changed from 4fb8c81b789b8677338f5ad79904a0172cc68843 to 06b8c526e2e8224eafb3fcf7712aea1f7cd382a3
+		[+]   crdroid: Add Now Playing event to Dynamic Bar
+		[+]   crdroid: Hide signal icon styles on devices without telephony
 
-	vendor/crDroidOTA changed from bf3a3d562e8e39e027cc6f48ccb05f0986176d97 to 239d95f7cdfdad79a78d825136ed7226118590aa
-		[+]   malbec, malbecc: new release (#1157)
-		[+]   aston/astonc/benz/salami/xigua/xueying: Update
-		[+]   rodin 12/25/26
-		[+]   alioth: update to crDroidAndroid-17.0-20261225-alioth-v13.2
+	packages/inputmethods/LatinIME changed from b634ded907f54f12475ac350b381bfd144cea519 to 4073f81c01c85d5b12e054cb5f4459394a58fc5b
+		[+]   LatinIME: Add per-language correction settings and Korean word suggestions
+		[+]   LatinIME: Add offline Pinyin, Japanese romaji conversion and Korean two-set input
 
+	prebuilts/tools-lineage changed from 7cf9452c82a0265d00e8c444f25639b7aa66969d to ee246bc39400202660e822fa0940f54fa21634b2
+		[-]   tools-lineage: Add alsatplg
+		[+]   tools-lineage: Add statically linked pigz
+
+	vendor/crDroidOTA changed from 239d95f7cdfdad79a78d825136ed7226118590aa to b474e1dc212096ec19e87ef3a19af969b2a3f293
+		[+]   evert: initial support (#1160)
+		[+]   fairlady/iceland/infiniti: Update
+		[+]   shiba, husky, akita: initial crDroid 13 (#1159)
+		[+]   cubs, grizzly, kodiak, yogi: Initial crDroid 13 for Pixel 11 family (#1158)
+		[+]   davinci: Update to crDroid 13.2
+
+	vendor/crowdin changed from 5bbdecc2fdf7977ac8ccebb8c10358c55acd21b3 to 8047e3567c5efbccc465a1652feb8611b785247a
+		[+]   crowdin: Delete stale translations
+
+	vendor/lineage changed from fa516481e2707aa022e9e2d362421dba35696b3e to 0e8f5c74b6a1b3f3943cdee0f170669e29626134
+		[-]   crdroid: Bump to version 13.2
+		[-]   crdroid: Move kernel log property to system_ext
+		[-]   crdroid: Enable kernel log buffer when building Matlog
+		[-]   common: Replace AppLocker from speed dexpreopt apps
+		[-]   crdroid: Create custom emoji font dir
+		[-]   build: fix cross-platform DTBO dependency cycle
+		[-]   overlay: Enable ambient AOD
+		[-]   envsetup: Fix host name generation to latest specs
+		[-]   common: Move adb root to eng builds
+		[-]   roomservice: Support including kernel snippets
+		[-]   vendor: changelog.sh: Fix changelog generation
+		[-]   release: Enable android.os flags
+		[-]   config: speed compile applocker
+		[-]   config: dexpreopt gamespace
+		[-]   crdroid: Fix material expressive for permission manager
+		[-]   common: Allow OTA downgrade regardless build type
+		[-]   overlay: Add gms location history to extra location packages
+		[-]   overlay: Add tethering to location exemption
+		[-]   overlay: Add SystemUI to location extra packages
+		[-]   overlay: Add OmniJaws to location extra packages
+		[-]   crdroid: Conditionally build ColumbusService
+		[-]   overlay: Update pallete for first boot
+		[-]   crdroid: roomservice: set default branch to 17.0
+		[-]   crdroid: createjson.sh: set proper branch link
+		[-]   aconfig: Enable new reveal animation for QS tiles
+		[-]   aconfig: Enable cloud search and album features in media picker
+		[-]   aconfig: Enable iconshapes and theme packs
+		[-]   aconfig: Enable icon shapes
+		[-]   aconfig: Launcher3: enable blur on more surfaces
+		[-]   aconfig: NSSL Dispatches complete event streams to Compose
+		[-]   aconfig: Enable flashlight strength tile support
+		[-]   overlay: device_config: Update from google
+		[-]   overlay: Use google-sans-flex for font config overlays
+		[-]   release: Enable clock_reactive_variants
+		[-]   vendor: changelog.sh: replace relative date strings with epoch math
+		[-]   release: Disable native app zygote prototype flags in cp2a
+		[-]   crdroid: Face unlock packages needs to be included explicitly
+		[-]   crdroid: Move face unlock biometric permission to system_ext
+		[-]   crdroid: Switch to AOSPA's face unlock implementation
+		[-]   overlay: Remove bouncer delay when face unlock is enabled
+		[-]   crdroid: Adding an option to build DeviceAsWebcam
